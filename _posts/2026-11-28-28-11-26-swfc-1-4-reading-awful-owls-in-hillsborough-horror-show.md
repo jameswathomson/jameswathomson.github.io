@@ -38,7 +38,7 @@ We gave it away three times and we could have conceded a few more goals.
 
 ## Episode transcript
 
-Chiffy Wednesday, five minute view from The Kop, after one of the worst performances that I've certainly seen in the last few years. Absolutely awful. Very, very difficult. 
+Sheffield Wednesday, five minute view from The Kop, after one of the worst performances that I've certainly seen in the last few years. Absolutely awful. Very, very difficult. 
 
 ## The surprise of hot water on The Kop
 
