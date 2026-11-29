@@ -58,7 +58,37 @@ if (!score) {
   }
 
   document.getElementById('mc-half-time').textContent = 'Half-time: ' + value('Half-time');
+async function setTeamCrest(teamName, imageId) {
+  try {
+    if (teamName.trim().toUpperCase() === 'SWFC') {
+      teamName = 'Sheffield Wednesday';
+    }
 
+    const url = new URL('https://www.thesportsdb.com/api/v1/json/123/searchteams.php');
+    url.searchParams.set('t', teamName);
+
+    const response = await fetch(url);
+    if (!response.ok) return;
+
+    const data = await response.json();
+    const teams = data.teams || [];
+
+    const team = teams.find(t =>
+      t.strTeam.trim().toLowerCase() === teamName.trim().toLowerCase()
+    );
+
+    if (team && team.strBadge) {
+      const img = document.getElementById(imageId);
+      img.src = team.strBadge;
+      img.alt = teamName + ' crest';
+    }
+  } catch (error) {
+    console.error('Team crest lookup failed:', teamName, error);
+  }
+}
+
+setTeamCrest(score[1], 'mc-home-crest');
+setTeamCrest(score[4], 'mc-away-crest');
 const goals = section('Goalscorers') || [];
 const goalTarget = document.getElementById('mc-goals');
 const homeGoals = goalTarget.querySelector('.mc-goals-home');
