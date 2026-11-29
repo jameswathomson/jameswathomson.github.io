@@ -115,15 +115,33 @@ if (!score) {
 
   document.getElementById('mc-half-time').textContent = 'Half-time: ' + value('Half-time');
 
-  const goals = section('Goalscorers') || [];
-  const goalTarget = document.getElementById('mc-goals');
-  const goalText = goals.map(el => el.textContent.trim()).filter(Boolean);
+const goals = section('Goalscorers') || [];
+const goalTarget = document.getElementById('mc-goals');
+const homeGoals = goalTarget.querySelector('.mc-goals-home');
+const awayGoals = goalTarget.querySelector('.mc-goals-away');
 
-  if (goalText.length && !goalText.every(t => t.toLowerCase().includes('no goalscorer'))) {
-    goalTarget.innerHTML = goals.map(el => el.innerHTML).join(' ');
-  } else {
-    document.getElementById('mc-goals-section').style.display = 'none';
-  }
+const goalItems = goals.flatMap(el =>
+  [...el.querySelectorAll('li')].map(li => li.textContent.trim())
+);
+
+if (goalItems.length && !goalItems.every(t => t.toLowerCase().includes('no goalscorer'))) {
+  goalItems.forEach(goal => {
+    const match = goal.match(/^(.*?)\s*[—–-]\s*(.+)$/);
+    if (!match) return;
+
+    const player = match[1].trim();
+    const team = match[2].trim().toLowerCase();
+
+    const item = document.createElement('div');
+    item.className = 'mc-goal';
+    item.textContent = player;
+
+    const isHome = team === score[1].trim().toLowerCase();
+    (isHome ? homeGoals : awayGoals).appendChild(item);
+  });
+} else {
+  document.getElementById('mc-goals-section').style.display = 'none';
+}
 
   const stats = section('Match Statistics') || [];
   const table = stats.find(el => el.tagName === 'TABLE');
