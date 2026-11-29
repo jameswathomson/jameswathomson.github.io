@@ -72,7 +72,12 @@
       font-weight: 800;
     }
   }
-
+  .mc-crest {
+    width: 48px;
+    height: 48px;
+    object-fit: contain;
+    flex-shrink: 0;
+  }
   .mc-home {
     justify-content: flex-end;
     text-align: right;
