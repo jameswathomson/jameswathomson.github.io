@@ -51,7 +51,18 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/videos/";
           },
-        },{id: "post-24-11-26-stevenage-0-0-swfc-lots-of-running-around-and-no-end-product",
+        },{id: "post-28-11-26-swfc-1-4-reading-awful-owls-in-hillsborough-horror-show",
+        
+          title: "28/11/26 SWFC 1-4 Reading: Awful Owls in Hillsborough horror show",
+        
+        description: "Sheffield Wednesday put in one of the worst performances of the last few years against a game reading. looking to bounce back.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/28-11-26-swfc-1-4-reading-awful-owls-in-hillsborough-horror-show/";
+          
+        },
+      },{id: "post-24-11-26-stevenage-0-0-swfc-lots-of-running-around-and-no-end-product",
         
           title: "24/11/26 Stevenage 0-0 SWFC: Lots of running around and no end product",
         
