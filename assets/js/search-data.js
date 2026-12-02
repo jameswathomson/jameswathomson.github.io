@@ -51,18 +51,7 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/videos/";
           },
-        },{id: "post-01-12-26-oxford-united-2-1-swfc-dirty-wednesday-better-but-still-lost",
-        
-          title: "01/12/26 Oxford United 2-1 SWFC: Dirty Wednesday better but still lost",
-        
-        description: "Five yellow cards in not a dirty game but despite a much improved showing the defence collapsed again",
-        section: "Posts",
-        handler: () => {
-          
-            window.location.href = "/blog/2026/01-12-26-oxford-united-2-1-swfc-dirty-wednesday-better-but-still-lost/";
-          
-        },
-      },{id: "post-28-11-26-swfc-1-4-reading-awful-owls-in-hillsborough-horror-show",
+        },{id: "post-28-11-26-swfc-1-4-reading-awful-owls-in-hillsborough-horror-show",
         
           title: "28/11/26 SWFC 1-4 Reading: Awful Owls in Hillsborough horror show",
         
@@ -535,9 +524,9 @@ ninja.data = [{
             window.location.href = "/blog/2025/gitpages/";
           
         },
-      },{id: "post-guts2025-james-thomson",
+      },{id: "post-what-the-future-of-engineering-could-hold-from-guts2025-linkedin",
         
-          title: '#guts2025 | James Thomson <svg width="1.2rem" height="1.2rem" top=".5rem" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><path d="M17 13.5v6H5v-12h6m3-3h6v6m0-6-9 9" class="icon_svg-stroke" stroke="#999" stroke-width="1.5" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round"></path></svg>',
+          title: 'What the future of Engineering could hold, from #GUTS2025 | LinkedIn <svg width="1.2rem" height="1.2rem" top=".5rem" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><path d="M17 13.5v6H5v-12h6m3-3h6v6m0-6-9 9" class="icon_svg-stroke" stroke="#999" stroke-width="1.5" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round"></path></svg>',
         
         description: "What the future of Engineering could hold, from #GUTS2025",
         section: "Posts",
