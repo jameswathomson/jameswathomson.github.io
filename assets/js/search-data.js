@@ -51,18 +51,7 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/videos/";
           },
-        },{id: "post-01-12-26-oxford-2-1-swfc-dirty-wednesday-better-but-still-lost",
-        
-          title: "01/12/26 Oxford 2-1 SWFC Dirty Wednesday better but still lost",
-        
-        description: "Five yellow cards in not a dirty game but despite a much improved showing the defence collapsed again",
-        section: "Posts",
-        handler: () => {
-          
-            window.location.href = "/blog/2026/01-12-26-oxford-2-1-swfc-dirty-wednesday-better-but-still-lost/";
-          
-        },
-      },{id: "post-28-11-26-swfc-1-4-reading-awful-owls-in-hillsborough-horror-show",
+        },{id: "post-28-11-26-swfc-1-4-reading-awful-owls-in-hillsborough-horror-show",
         
           title: "28/11/26 SWFC 1-4 Reading: Awful Owls in Hillsborough horror show",
         
