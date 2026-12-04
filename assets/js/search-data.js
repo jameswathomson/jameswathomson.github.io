@@ -3,14 +3,14 @@ const ninja = document.querySelector('ninja-keys');
 
 // add the home and posts menu items
 ninja.data = [{
-    id: "nav-about",
-    title: "About",
+    id: "nav-home",
+    title: "Home",
     section: "Navigation",
     handler: () => {
       window.location.href = "/";
     },
-  },{id: "nav-blog",
-          title: "Blog",
+  },{id: "nav-writing",
+          title: "Writing",
           description: "",
           section: "Navigation",
           handler: () => {
@@ -23,30 +23,9 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/projects/";
           },
-        },{id: "nav-repositories",
-          title: "Repositories",
-          description: "My GitHub stats and some useful repository links",
-          section: "Navigation",
-          handler: () => {
-            window.location.href = "/repositories/";
-          },
-        },{id: "nav-podcasts",
-          title: "Podcasts",
-          description: "This page contains an RSS updated feed of my audio podcasts",
-          section: "Navigation",
-          handler: () => {
-            window.location.href = "/Podcast/";
-          },
-        },{id: "nav-teaching",
-          title: "Teaching",
-          description: "Interesting subjects I have taught over the years.",
-          section: "Navigation",
-          handler: () => {
-            window.location.href = "/teaching/";
-          },
-        },{id: "nav-videos",
-          title: "Videos",
-          description: "Videos from my channel",
+        },{id: "nav-media",
+          title: "Media",
+          description: "Videos, shorts and podcasts",
           section: "Navigation",
           handler: () => {
             window.location.href = "/videos/";
@@ -535,9 +514,9 @@ ninja.data = [{
             window.location.href = "/blog/2025/gitpages/";
           
         },
-      },{id: "post-what-the-future-of-engineering-could-hold-from-guts2025-linkedin",
+      },{id: "post-guts2025-james-thomson",
         
-          title: 'What the future of Engineering could hold, from #GUTS2025 | LinkedIn <svg width="1.2rem" height="1.2rem" top=".5rem" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><path d="M17 13.5v6H5v-12h6m3-3h6v6m0-6-9 9" class="icon_svg-stroke" stroke="#999" stroke-width="1.5" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round"></path></svg>',
+          title: '#guts2025 | James Thomson <svg width="1.2rem" height="1.2rem" top=".5rem" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><path d="M17 13.5v6H5v-12h6m3-3h6v6m0-6-9 9" class="icon_svg-stroke" stroke="#999" stroke-width="1.5" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round"></path></svg>',
         
         description: "What the future of Engineering could hold, from #GUTS2025",
         section: "Posts",
