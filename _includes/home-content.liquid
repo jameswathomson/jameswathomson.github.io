@@ -1,0 +1,104 @@
+
+<div class="thinking-home">
+
+  <!-- Introduction -->
+  <section class="thinking-hero">
+    <div class="thinking-intro">
+      <p class="thinking-eyebrow">CURIOSITY • CREATIVITY • CONNECTION</p>
+      <h1>The Thinking<br>Workshop<span>.</span></h1>
+      <p class="thinking-lead">
+        Technology, creativity, learning and the things that make life interesting.
+      </p>
+      <p class="thinking-description">
+        I'm James. I like exploring how things work, learning how to make new
+        things, and finding interesting ways to connect technology, creativity
+        and ideas. This is where I collect some of those experiments, projects
+        and thoughts.
+      </p>
+      <a class="thinking-text-link" href="#explore">Explore the workshop <span>↓</span></a>
+    </div>
+  </section>
+
+  <!-- Topics -->
+  <section class="thinking-section" id="explore">
+    <div class="thinking-section-heading">
+      <div>
+        <p class="thinking-eyebrow">A FEW THINGS I'M INTERESTED IN</p>
+        <h2>Explore the workshop</h2>
+      </div>
+      <p class="thinking-section-note">Different interests. One curious mind.</p>
+    </div>
+
+    <div class="thinking-topic-grid">
+
+      <a class="thinking-topic" href="{{ '/blog/' | relative_url }}">
+        <img src="{{ '/assets/img/technology-ai.webp' | relative_url }}"
+             alt="An n8n automation workflow on a computer screen">
+        <div class="thinking-topic-content">
+          <h3>Technology &amp; AI</h3>
+          <p>Technology, automation, software and experiments with what's possible.</p>
+          <span class="thinking-card-link">Explore <span>↗</span></span>
+        </div>
+      </a>
+
+      <a class="thinking-topic" href="{{ '/projects/' | relative_url }}">
+        <img src="{{ '/assets/img/headphone-sculpture.png' | relative_url }}"
+             alt="A 3D-printed hand sculpture surrounded by headphones">
+        <div class="thinking-topic-content">
+          <h3>Making &amp; Projects</h3>
+          <p>3D printing, mechanical ideas, photography and things made from scratch.</p>
+          <span class="thinking-card-link">Explore <span>↗</span></span>
+        </div>
+      </a>
+
+      <a class="thinking-topic" href="{{ '/teaching/' | relative_url }}">
+        <img src="{{ '/assets/img/education-project-demo.png' | relative_url }}"
+             alt="A practical technology project demonstration in a classroom">
+        <div class="thinking-topic-content">
+          <h3>Education &amp; Skills</h3>
+          <p>Learning, skills, education and thoughts about the future.</p>
+          <span class="thinking-card-link">Explore <span>↗</span></span>
+        </div>
+      </a>
+
+      <a class="thinking-topic" href="{{ '/blog/' | relative_url }}">
+        <img src="{{ '/assets/img/thoughts-and-ideas.png' | relative_url }}"
+             alt="A lake surrounded by green hills and woodland">
+        <div class="thinking-topic-content">
+          <h3>Thoughts &amp; Ideas</h3>
+          <p>Observations, ideas and the occasional opinion.</p>
+          <span class="thinking-card-link">Explore <span>↗</span></span>
+        </div>
+      </a>
+
+    </div>
+  </section>
+
+  <!-- Latest writing -->
+  <section class="thinking-section thinking-latest">
+    <div class="thinking-section-heading">
+      <div>
+        <p class="thinking-eyebrow">FROM THE WORKSHOP</p>
+        <h2>Latest writing</h2>
+      </div>
+      <a class="thinking-text-link" href="{{ '/blog/' | relative_url }}">All writing ↗</a>
+    </div>
+
+    {% assign recent_posts = site.posts | slice: 0, 4 %}
+    <div class="thinking-post-list">
+      {% for post in recent_posts %}
+        <a class="thinking-post" href="{{ post.url | relative_url }}">
+          <span class="thinking-post-date">{{ post.date | date: "%d %b %Y" }}</span>
+          <span class="thinking-post-title">{{ post.title }}</span>
+          <span class="thinking-post-arrow">↗</span>
+        </a>
+      {% endfor %}
+    </div>
+  </section>
+
+  <!-- Closing thought -->
+  <section class="thinking-closing">
+    <p>Always curious. Always learning. Always making something.</p>
+  </section>
+
+</div>
