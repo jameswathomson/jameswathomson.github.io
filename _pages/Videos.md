@@ -1,62 +1,236 @@
 ---
 layout: page
 permalink: /videos/
-title: Videos
-description: Videos from my channel
+title: Media
+description: Videos, shorts and podcasts
 nav: true
-nav_order: 7
+nav_order: 3
 ---
 
-<style>
-  .video-section {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 16px; /* space between items */
-    justify-content: center;
-    margin-top: 20px;
-  }
+<div class="media-intro">
+  <p>Watch, listen and explore the things I'm creating.</p>
+</div>
 
-  .video-card {
-    flex: 1 1 300px; /* responsive flex-basis with grow and shrink */
-    max-width: 300px;
-    text-align: center;
-  }
+<section class="media-channel">
+  <h2>Jamie T Lens</h2>
+  <p>Photography, live music and other visual projects.</p>
 
-  .video-card img {
-    width: 100%;
-    height: auto;
-    border-radius: 8px;
-  }
+  <h3>Latest videos</h3>
+  <div class="media-video-grid" id="jamie-videos">
+    <p>Loading videos...</p>
+  </div>
 
-  @media (max-width: 768px) {
-    .video-section {
-      flex-direction: column;
-      align-items: center;
+  <h3>Latest shorts</h3>
+  <div class="media-shorts-grid" id="jamie-shorts">
+    <p>Loading Shorts...</p>
+  </div>
+
+  <p><a href="https://www.youtube.com/@JamieTLens" target="_blank" rel="noopener">Visit Jamie T Lens on YouTube →</a></p>
+</section>
+
+<section class="media-channel">
+  <h2>Five Minute View From The Kop</h2>
+  <p>Sheffield Wednesday, football chat, match reactions and podcast episodes.</p>
+
+  <h3>Latest videos</h3>
+  <div class="media-video-grid" id="kop-videos">
+    <p>Loading videos...</p>
+  </div>
+
+  <h3>Latest shorts</h3>
+  <div class="media-shorts-grid" id="kop-shorts">
+    <p>Loading Shorts...</p>
+  </div>
+
+  <p><a href="https://www.youtube.com/@FiveMinuteViewFromTheKop" target="_blank" rel="noopener">Visit Five Minute View From The Kop on YouTube →</a></p>
+</section>
+
+<section class="media-channel">
+  <h2>Echoes of Perception</h2>
+  <p>Drone footage, landscapes, travel and visual explorations.</p>
+
+  <h3>Latest videos</h3>
+  <div class="media-video-grid" id="echoes-videos">
+    <p>Loading videos...</p>
+  </div>
+
+  <h3>Latest shorts</h3>
+  <div class="media-shorts-grid" id="echoes-shorts">
+    <p>Loading Shorts...</p>
+  </div>
+
+  <p><a href="https://www.youtube.com/@EchoesOfPerception" target="_blank" rel="noopener">Visit Echoes of Perception on YouTube →</a></p>
+</section>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+
+  const channels = [
+    {
+      id: "UCak2naBqApgIpFZ0GbINwEA",
+      videos: "jamie-videos",
+      shorts: "jamie-shorts"
+    },
+    {
+      id: "UCCRi8hsULp3BY7UBHXaxipw",
+      videos: "kop-videos",
+      shorts: "kop-shorts"
+    },
+    {
+      id: "UCgR7VDoJ12cH20DskSd9CLA",
+      videos: "echoes-videos",
+      shorts: "echoes-shorts"
+    }
+  ];
+
+  async function loadChannel(channel) {
+
+    const feedUrl =
+      "https://www.youtube.com/feeds/videos.xml?channel_id=" +
+      channel.id;
+
+    const proxyUrl =
+      "https://proxy.cors.dev/" + feedUrl;
+
+    try {
+
+      const response = await fetch(proxyUrl);
+
+      if (!response.ok) {
+        throw new Error("HTTP " + response.status);
+      }
+
+      const xmlText = await response.text();
+
+      const xml = new DOMParser().parseFromString(
+        xmlText,
+        "application/xml"
+      );
+
+      if (xml.querySelector("parsererror")) {
+        throw new Error("Could not read RSS feed");
+      }
+
+      const entries = Array.from(xml.getElementsByTagName("entry"));
+
+      const videos = [];
+      const shorts = [];
+
+      entries.forEach(function (entry) {
+
+        const titleElement = entry.getElementsByTagName("title")[0];
+        const title = titleElement ? titleElement.textContent : "Untitled video";
+
+        const links = Array.from(entry.getElementsByTagName("link"));
+
+        const alternateLink = links.find(function (link) {
+          return link.getAttribute("rel") === "alternate";
+        });
+
+        const videoUrl = alternateLink
+          ? alternateLink.getAttribute("href")
+          : "";
+
+        const videoIdElements = entry.getElementsByTagNameNS(
+          "http://www.youtube.com/xml/schemas/2015",
+          "videoId"
+        );
+
+        const videoId = videoIdElements.length
+          ? videoIdElements[0].textContent
+          : "";
+
+        const thumbnailElements = entry.getElementsByTagNameNS(
+          "http://search.yahoo.com/mrss/",
+          "thumbnail"
+        );
+
+        const thumbnail = thumbnailElements.length
+          ? thumbnailElements[0].getAttribute("url")
+          : "https://img.youtube.com/vi/" + videoId + "/hqdefault.jpg";
+
+        if (!videoUrl || !videoId) return;
+
+        const item = {
+          title: title,
+          url: videoUrl,
+          thumbnail: thumbnail
+        };
+
+        if (videoUrl.includes("/shorts/")) {
+          shorts.push(item);
+        } else {
+          videos.push(item);
+        }
+
+      });
+
+      renderVideos(channel.videos, videos, false);
+      renderVideos(channel.shorts, shorts, true);
+
+    } catch (error) {
+
+      console.error("YouTube feed error:", channel.id, error);
+
+      document.getElementById(channel.videos).textContent =
+        "Unable to load videos at the moment.";
+
+      document.getElementById(channel.shorts).textContent =
+        "Unable to load Shorts at the moment.";
+
     }
   }
-</style>
 
-<h2>Videos</h2>
+  
+function renderVideos(containerId, items, isShort) {
 
-<div class="video-section">
-  <div class="video-card">
-    <a href="https://www.youtube.com/@JamieTLens">
-      <img src="https://yt3.ggpht.com/O8MjwLGwaFaP18x6U52n9YsxmLGCITh2lCD5oXli5CSA0Q34MsJosfuxwQgbSMyi-MZNQcEKnw=s600-c-k-c0x00ffffff-no-rj-rp-mo" alt="Sagoth66 Channel">
-    </a>
-    <p>The original channel has been going for a long time and is mostly gig videos I have filmed for local bands.</p>
-  </div>
+  const container = document.getElementById(containerId);
+  const heading = container.previousElementSibling;
 
-  <div class="video-card">
-    <a href="https://www.youtube.com/channel/UCgR7VDoJ12cH20DskSd9CLA">
-      <img src="https://yt3.ggpht.com/iyDOCnTEg-9vWW0h8wCInxS46DDn08pKW2QYcpACzZmCi0l-vMYjPcy3x1HbnpHQQikGgtFD=s600-c-k-c0x00ffffff-no-rj-rp-mo" alt="Echoes of Perception">
-    </a>
-    <p>The Echoes of Perception brand came about when I bought a drone and wanted to post videos without bothering musical subscribers.</p>
-  </div>
+  container.replaceChildren();
 
-  <div class="video-card">
-    <a href="https://www.youtube.com/@FiveMinuteViewFromTheKop">
-      <img src="https://yt3.ggpht.com/gniUfcIhxwLoufIvv11AQG_4hFKzeYUVRnLbGvPBCe2Msl4BZTWZU7_EJjQJDyvkrwoyol1OQw=s600-c-k-c0x00ffffff-no-rj-rp-mo" alt="5 Minute View From The Kop">
-    </a>
-    <p>The 5 Minute View From The Kop was created recently using YouTube's RSS import from Spotify to reach a wider audience.</p>
-  </div>
-</div>
+  const latest = items.slice(0, 6);
+
+  // Hide the heading and grid if there are no uploads
+  if (latest.length === 0) {
+    container.style.display = "none";
+    heading.style.display = "none";
+    return;
+  }
+
+  container.style.display = "";
+  heading.style.display = "";
+
+  latest.forEach(function (item) {
+
+    const card = document.createElement("div");
+    card.className = isShort
+      ? "media-short-card"
+      : "media-video-card";
+
+    const link = document.createElement("a");
+    link.href = item.url;
+    link.target = "_blank";
+    link.rel = "noopener noreferrer";
+
+    const image = document.createElement("img");
+    image.src = item.thumbnail;
+    image.alt = item.title;
+    image.loading = "lazy";
+
+    const title = document.createElement("p");
+    title.textContent = item.title;
+
+    link.appendChild(image);
+    link.appendChild(title);
+    card.appendChild(link);
+    container.appendChild(card);
+
+  });
+}
+
+
+  channels.forEach(loadChannel);
+
+});
+</script>

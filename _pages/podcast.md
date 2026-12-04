@@ -2,7 +2,7 @@
 layout: page
 permalink: /Podcast/
 title: Podcasts
-nav: true
+nav: false
 nav_order: 5
 description: This page contains an RSS updated feed of my audio podcasts
 toc:
