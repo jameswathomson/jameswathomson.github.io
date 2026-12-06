@@ -4,7 +4,7 @@ title: "20/11/26 Barnsley 1-2 SWFC: Not so easy does it as Owls go third"
 date: 2026-11-20 22:08:17
 description: Sheffield Wednesday made very hard work of a game against almost bottom of the table. Barnsley two early goals and then they clung on and ran out two one winners
 tags: sheffield-wednesday
-categories: podcast
+categories: Media
 podcast_guid: fb1bbce6-39ee-4e81-8949-7f4ed77121f8
 ---
 

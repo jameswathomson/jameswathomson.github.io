@@ -4,7 +4,7 @@ title: "08/08/26 SWFC 1-0 Bolton: Proud of the boys"
 date: 2026-08-08 16:24:41
 description: The owls have the perfect response to the Oldham game with a great performance and a win as a bonus
 tags: sheffield-wednesday
-categories: podcast
+categories: Media
 podcast_guid: da8b5263-b872-4fda-84e3-ea5723b9c458
 ---
 

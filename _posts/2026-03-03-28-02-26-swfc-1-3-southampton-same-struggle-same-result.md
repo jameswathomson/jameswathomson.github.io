@@ -4,7 +4,7 @@ title: "28/02/26 - SWFC 1-3 Southampton: Same struggle, same result"
 date: 2026-03-03 07:24:03
 description: The owls went down again at home after showing some spirit but were again undone by poor defending. The glimmers of hope are still there, we are capable of beating someone, we just need to find them!
 tags: sheffield-wednesday
-categories: podcast
+categories: Media
 podcast_guid: f98a17cd-74fd-4bc0-9bb8-245a55b2a338
 ---
 

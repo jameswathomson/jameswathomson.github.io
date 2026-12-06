@@ -4,7 +4,7 @@ title: "01/11/26 SWFC 1-1 Blackpool: Handball!"
 date: 2026-11-01 16:24:02
 description: A new dawn, a spirited display but ultimately the owls shot themselves in the feet
 tags: sheffield-wednesday
-categories: podcast
+categories: Media
 podcast_guid: 8a0235ea-c2af-4828-a238-588c2bf8329d
 ---
 

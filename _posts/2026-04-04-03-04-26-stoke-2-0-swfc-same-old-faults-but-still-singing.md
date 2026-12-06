@@ -4,7 +4,7 @@ title: "03/04/26 - Stoke 2-0 SWFC: Same old faults but still singing"
 date: 2026-04-04 11:32:36
 description: Sheffield Wednesday went down two nil away at Stoke. the fans were amazing if not the team but we still keep trying. still keep singing
 tags: sheffield-wednesday
-categories: podcast
+categories: Media
 podcast_guid: 0c04261e-8d99-4937-89ed-128536aab5ee
 ---
 

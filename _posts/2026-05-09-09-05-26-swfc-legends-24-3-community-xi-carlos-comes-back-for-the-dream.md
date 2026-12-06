@@ -4,7 +4,7 @@ title: "09/05/26 SWFC Legends 24-3 Community XI: Carlos comes back for the dream
 date: 2026-05-09 15:48:30
 description: Carlos returned with the players from 2016 to thrill Hillsborough in aid of charity
 tags: sheffield-wednesday
-categories: podcast
+categories: Media
 podcast_guid: f07e2125-7a8a-4201-8d69-09fec4ecbdd8
 ---
 

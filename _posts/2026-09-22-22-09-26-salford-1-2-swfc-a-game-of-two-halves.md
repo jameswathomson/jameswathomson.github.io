@@ -4,7 +4,7 @@ title: "22/09/26 Salford 1-2 SWFC: A game of two halves"
 date: 2026-09-22 20:07:31
 description: After a dire first half the owls managed to show quality and turn the game around, coming from behind to win 2-1 in the Football League Trophy against a side who they had never played before
 tags: sheffield-wednesday
-categories: podcast
+categories: Media
 podcast_guid: 325b6cd5-ae2e-406e-ab52-ad8389c16aae
 ---
 

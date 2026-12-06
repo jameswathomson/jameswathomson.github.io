@@ -4,7 +4,7 @@ title: "10/10/26 Huddersfield 2-2 SWFC: Owls get out of jail"
 date: 2026-10-10 16:25:04
 description: 88 minutes and we were down and out, and then in Fergie time we managed to pull it out of the bag
 tags: sheffield-wednesday
-categories: podcast
+categories: Media
 podcast_guid: 074c1a25-808f-462b-81a4-73dcb26327ab
 ---
 

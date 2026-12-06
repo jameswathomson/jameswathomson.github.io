@@ -4,7 +4,7 @@ title: "20/10/26 Notts County 2-0 SWFC: A series of unfortunate events"
 date: 2026-10-21 11:29:17
 description: A poor showing away in Nottingham, two sides amongst the oldest in the league but will we ever learn?
 tags: sheffield-wednesday
-categories: podcast
+categories: Media
 podcast_guid: 99db69fb-6032-4cb8-81f9-abf587f9fb4a
 ---
 

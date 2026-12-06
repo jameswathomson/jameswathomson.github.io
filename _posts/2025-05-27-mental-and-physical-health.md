@@ -4,7 +4,7 @@ title: The horror of health creep
 date: 2025-05-27 16:40:16
 description: Navigating whole body health
 tags: ['mental-health', 'physical-health', 'stress', 'work-life-balance']
-categories: health
+categories: Health
 thumbnail: https://clipart-library.com/img/83576.jpg
 ---
 

@@ -4,7 +4,7 @@ title: "22/04/26 Middlesbrough 1-0 SWFC: Owls slump again as we gift Boro the wi
 date: 2026-04-22 21:10:53
 description: The fans were premier League but the defence had a Sunday league moment as we gifted a close game to promotion chasing Boro
 tags: sheffield-wednesday
-categories: podcast
+categories: Media
 podcast_guid: 05857a59-15d2-4cbe-bf0e-e00862fc8894
 ---
 

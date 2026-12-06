@@ -1,0 +1,27 @@
+
+{% assign banner_title = include.title | default: page.title %}
+{% assign banner_subtitle = include.subtitle | default: page.subtitle %}
+{% assign banner_image = include.image | default: page.banner_image %}
+
+<section class="workshop-page-banner">
+  <div class="workshop-banner-photo"
+       style="background-image: url('{{ banner_image | relative_url }}');">
+  </div>
+
+  <div class="workshop-banner-panel">
+    <div class="workshop-banner-accent"></div>
+    <div class="workshop-banner-brand">THE THINKING WORKSHOP</div>
+    <h1>{{ banner_title }}</h1>
+    {% if banner_subtitle %}
+      <p>{{ banner_subtitle }}</p>
+    {% endif %}
+  </div>
+
+  <div class="workshop-banner-angle"></div>
+</section>
+
+<nav class="workshop-breadcrumb" aria-label="Breadcrumb">
+  <a href="{{ '/' | relative_url }}">⌂</a>
+  <span>/</span>
+  <span>{{ banner_title | upcase }}</span>
+</nav>

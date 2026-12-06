@@ -361,3 +361,362 @@
   font-weight: 700;
   letter-spacing: 0.13em;
 }
+
+
+/* About Me page */
+
+.about-intro {
+  margin-bottom: 3.5rem;
+}
+
+.about-intro h2 {
+  margin-bottom: 0.6rem;
+}
+
+.about-section {
+  margin: 3.5rem 0;
+}
+
+.about-split {
+  display: grid;
+  grid-template-columns: minmax(0, 1.5fr) minmax(220px, 0.85fr);
+  gap: 3rem;
+  align-items: center;
+}
+
+.about-photo-left {
+  grid-template-columns: minmax(220px, 0.85fr) minmax(0, 1.5fr);
+}
+
+.about-copy {
+  min-width: 0;
+}
+
+.about-copy h2 {
+  margin-top: 0;
+  margin-bottom: 1rem;
+}
+
+.about-feature-image {
+  margin: 0;
+  width: 100%;
+}
+
+.about-feature-image img {
+  display: block;
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.about-gallery {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+  margin-top: 2rem;
+}
+
+.about-gallery figure {
+  margin: 0;
+  overflow: hidden;
+  border-radius: 8px;
+}
+
+.about-gallery img {
+  display: block;
+  width: 100%;
+  height: 210px;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.about-gallery figure:hover img {
+  transform: scale(1.04);
+}
+
+.about-wednesday-image {
+  margin: 3rem auto;
+  max-width: 700px;
+}
+
+.about-wednesday-image img {
+  display: block;
+  width: 100%;
+  max-height: 380px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+@media (max-width: 767px) {
+  .about-split,
+  .about-photo-left {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+
+  .about-photo-left .about-feature-image {
+    order: 2;
+  }
+
+  .about-feature-image img {
+    height: 260px;
+  }
+
+  .about-gallery {
+    grid-template-columns: 1fr;
+  }
+
+  .about-gallery img {
+    height: 240px;
+  }
+
+  .about-section {
+    margin: 2.5rem 0;
+  }
+}
+
+
+
+
+/* =========================================
+   THE THINKING WORKSHOP - PAGE BANNER
+   ========================================= */
+
+.workshop-page-banner {
+  position: relative;
+  height: 180px;
+  overflow: hidden;
+  background: #071d35;
+  color: #fff;
+}
+
+.workshop-banner-photo {
+  position: absolute;
+  inset: 0;
+  background-size: cover;
+  background-position: 65% center;
+  z-index: 1;
+}
+
+.workshop-banner-panel {
+  position: absolute;
+  inset: 0;
+  width: 58%;
+  padding: 24px 7%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  background: linear-gradient(110deg, #06192d, #092747);
+  clip-path: polygon(0 0, 100% 0, 82% 100%, 0 100%);
+  z-index: 3;
+}
+
+.workshop-banner-accent {
+  position: absolute;
+  left: 3%;
+  top: 30px;
+  width: 6px;
+  height: 56px;
+  background: #1684dc;
+}
+
+.workshop-banner-brand {
+  margin-left: 28px;
+  margin-bottom: 8px;
+  color: #fff;
+  font-size: 0.95rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+}
+
+.workshop-banner-panel h1 {
+  margin: 0 0 5px 28px;
+  color: #fff;
+  font-size: 2.4rem;
+  font-weight: 700;
+  line-height: 1.1;
+}
+
+.workshop-banner-panel p {
+  margin: 0 0 0 28px;
+  color: #dce6f1;
+  font-size: 0.95rem;
+  white-space: normal;
+  max-width: 90%;
+}
+
+.workshop-banner-angle {
+  position: absolute;
+  z-index: 2;
+  top: 0;
+  bottom: 0;
+  left: 40%;
+  width: 16.7%;
+  background: rgba(20, 100, 190, 0.55);
+  clip-path: polygon(70% 0, 100% 0, 30% 100%, 0 100%);
+  pointer-events: none;
+}
+
+.workshop-breadcrumb {
+  min-height: 48px;
+  padding: 12px max(calc((100% - 1200px) / 2), 5%);
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  background: #e9eef4;
+  color: #687384;
+  font-size: 0.85rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  margin-bottom: 30px;
+}
+
+.workshop-breadcrumb a {
+  color: #176bc0;
+  font-size: 1.1rem;
+  text-decoration: none;
+}
+
+@media (max-width: 767px) {
+  .workshop-page-banner {
+    height: 180px;
+  }
+
+  .workshop-banner-photo {
+    left: 25%;
+    opacity: 0.55;
+  }
+
+  .workshop-banner-panel {
+    width: 85%;
+    padding: 20px 5%;
+    background: linear-gradient(90deg, #06192d 65%, rgba(6, 25, 45, 0.8));
+    clip-path: none;
+  }
+
+  .workshop-banner-accent {
+    left: 5%;
+    top: 27px;
+    height: 48px;
+  }
+
+  .workshop-banner-brand {
+    font-size: 0.75rem;
+  }
+
+  .workshop-banner-panel h1 {
+    font-size: 2rem;
+  }
+
+  .workshop-banner-panel p {
+    font-size: 0.8rem;
+    white-space: normal;
+  }
+
+  .workshop-banner-angle {
+    display: none;
+  }
+}
+
+/* Blog filter controls */
+
+.blog-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 28px 0 42px;
+  padding: 18px 20px;
+  background: #f3f6fa;
+  border-left: 4px solid #1760b5;
+  border-radius: 0 6px 6px 0;
+}
+
+.blog-filter-group {
+  position: relative;
+  min-width: 150px;
+}
+
+.blog-filter-group summary {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  cursor: pointer;
+  list-style: none;
+  font-weight: 600;
+  color: #172b45;
+}
+
+.blog-filter-group summary::-webkit-details-marker {
+  display: none;
+}
+
+.blog-filter-group summary::after {
+  content: "+";
+  color: #1760b5;
+  font-size: 1.1rem;
+  margin-left: 4px;
+}
+
+.blog-filter-group[open] summary::after {
+  content: "−";
+}
+
+.blog-filter-count {
+  font-size: 0.75rem;
+  color: #64748b;
+  font-weight: 500;
+}
+
+.blog-filter-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 14px;
+  max-width: 850px;
+}
+
+.blog-filter-links a {
+  display: inline-block;
+  padding: 5px 10px;
+  background: #ffffff;
+  border: 1px solid #d8e0ea;
+  border-radius: 4px;
+  color: #1760b5;
+  font-size: 0.88rem;
+  text-decoration: none;
+  transition: all 0.2s ease;
+}
+
+.blog-filter-links a:hover {
+  background: #1760b5;
+  border-color: #1760b5;
+  color: #ffffff;
+}
+
+.blog-year-filter {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.blog-filter-label {
+  font-weight: 600;
+  color: #172b45;
+}
+
+.blog-year-filter .blog-filter-links {
+  margin-top: 0;
+}
+
+@media (max-width: 600px) {
+  .blog-filters {
+    flex-direction: column;
+  }
+
+  .blog-filter-group,
+  .blog-year-filter {
+    width: 100%;
+  }
+}

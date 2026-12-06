@@ -4,7 +4,7 @@ title: "19/09/26 SWFC 0-0 Stockport: Promising a lot and delivering nothing"
 date: 2026-09-19 16:46:56
 description: The owls flattered to deceive against a free scoring Stockport on the game that everyone was expecting goals there wasn't any
 tags: sheffield-wednesday
-categories: podcast
+categories: Media
 podcast_guid: 173d5c90-01ee-44d9-a25f-aaa29582441e
 ---
 

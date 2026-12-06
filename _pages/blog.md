@@ -2,6 +2,8 @@
 layout: default
 permalink: /blog/
 title: Writing
+subtitle: Notes, reflections and ideas on technology, education and the things that interest me.
+banner_image: /assets/img/writing-banner.png
 nav: true
 nav_order: 1
 pagination:
@@ -12,9 +14,11 @@ pagination:
   sort_field: date
   sort_reverse: true
   trail:
-    before: 1 # The number of links before the current page
-    after: 3 # The number of links after the current page
+    before: 1
+    after: 3
 ---
+
+{% include page-banner.liquid %}
 
 <div class="post">
 
@@ -23,10 +27,7 @@ pagination:
 
 {% if blog_name_size > 0 or blog_description_size > 0 %}
 
-  <div class="header-bar">
-    <h1>{{ site.blog_name }}</h1>
-    <h2>{{ site.blog_description }}</h2>
-  </div>
+  
   {% endif %}
 
 {% comment %}
@@ -57,41 +58,61 @@ pagination:
   </div>
   {% endif %}
   {% endcomment %}
-<p>
-<p></p>
-Tags: 
-    {% assign sorted_tags = site.tags | sort %}
-    {% for tag in sorted_tags %}
-    <a href="/blog/tag/{{ tag[0] }}/">
-        {{ tag[0] }}
-    </a>{% unless forloop.last %} | {% endunless %}
-    {% endfor %}
-</p>
-<p>
-Categories: 
-    {% assign sorted_categories = site.categories | sort %}
-    {% for category in sorted_categories %}
-    <a href="/blog/category/{{ category[0] | slugify }}/">
-        {{ category[0] }}
-    </a>{% unless forloop.last %} | {% endunless %}
-    {% endfor %}
-</p>
-<p>
-{% assign years = "" | split: "" %}
-Years:
-{% for post in site.posts %}
-  {% assign year = post.date | date: "%Y" %}
-  {% unless years contains year %}
-    {% assign years = years | push: year %}
-  {% endunless %}
-{% endfor %}
 
-{% assign sorted_years = years | sort | reverse %}
+<div class="blog-filters">
 
-{% for year in sorted_years %}
-    <a href="/blog/{{ year }}/">{{ year }}</a>{% unless forloop.last %} | {% endunless %}
-{% endfor %}
-</p>
+  {% assign sorted_tags = site.tags | sort %}
+  <details class="blog-filter-group">
+    <summary>
+      <span>Tags</span>
+      <span class="blog-filter-count">{{ sorted_tags.size }}</span>
+    </summary>
+    <div class="blog-filter-links">
+      {% for tag in sorted_tags %}
+        <a href="{{ tag[0] | slugify | prepend: '/blog/tag/' | append: '/' | relative_url }}">
+          {{ tag[0] }}
+        </a>
+      {% endfor %}
+    </div>
+  </details>
+
+  {% assign sorted_categories = site.categories | sort %}
+  <details class="blog-filter-group">
+    <summary>
+      <span>Categories</span>
+      <span class="blog-filter-count">{{ sorted_categories.size }}</span>
+    </summary>
+    <div class="blog-filter-links">
+      {% for category in sorted_categories %}
+        <a href="{{ category[0] | slugify | prepend: '/blog/category/' | append: '/' | relative_url }}">
+          {{ category[0] }}
+        </a>
+      {% endfor %}
+    </div>
+  </details>
+
+  {% assign years = "" | split: "" %}
+  {% for post in site.posts %}
+    {% assign year = post.date | date: "%Y" %}
+    {% unless years contains year %}
+      {% assign years = years | push: year %}
+    {% endunless %}
+  {% endfor %}
+
+  {% assign sorted_years = years | sort | reverse %}
+
+  <div class="blog-filter-group blog-year-filter">
+    <span class="blog-filter-label">Years</span>
+    <div class="blog-filter-links">
+      {% for year in sorted_years %}
+        <a href="{{ year | prepend: '/blog/' | append: '/' | relative_url }}">
+          {{ year }}
+        </a>
+      {% endfor %}
+    </div>
+  </div>
+
+</div>
 
 
 {% assign featured_posts = site.posts | where: "featured", "true" %}

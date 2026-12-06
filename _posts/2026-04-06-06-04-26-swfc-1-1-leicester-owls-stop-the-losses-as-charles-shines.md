@@ -4,7 +4,7 @@ title: "06/04/26 SWFC 1-1 Leicester: Owls stop the losses as Charles shines"
 date: 2026-04-06 16:32:37
 description: The owls were leading for most of the game but given how one sided it was we have to be happy with the result
 tags: sheffield-wednesday
-categories: podcast
+categories: Media
 podcast_guid: 8aa9253a-b11d-4159-93a3-0cedc4011afd
 ---
 
