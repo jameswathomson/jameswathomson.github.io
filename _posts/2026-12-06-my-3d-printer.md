@@ -2,7 +2,7 @@
 layout: post
 title: "My 3D Printer"
 date: 2026-12-06 00:36:38
-description: "The evolving story of my 3d printing"
+description: "The evolving story of my 3d printing from my first experience of it to my home lab"
 categories: [Projects]
 tags: [project, 3d-printing, flashforge, ad5x, 3d-design]
 ---
