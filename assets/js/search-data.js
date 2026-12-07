@@ -41,7 +41,7 @@ ninja.data = [{
         
           title: "T-Shirt Printing",
         
-        description: "A short summary of the post.",
+        description: "I have a lot of t-shirts, I&#39;ve spent a fortune over the years on them and so I thought, why not make my own? This is how I did it!",
         section: "Posts",
         handler: () => {
           
@@ -52,22 +52,11 @@ ninja.data = [{
         
           title: "My 3D Printer",
         
-        description: "The evolving story of my 3d printing",
+        description: "The evolving story of my 3d printing from my first experience of it to my home lab",
         section: "Posts",
         handler: () => {
           
             window.location.href = "/blog/2026/my-3d-printer/";
-          
-        },
-      },{id: "post-test2",
-        
-          title: "test2",
-        
-        description: "A short summary of the post.",
-        section: "Posts",
-        handler: () => {
-          
-            window.location.href = "/blog/2026/test2/";
           
         },
       },{id: "post-01-12-26-oxford-united-2-1-swfc-dirty-wednesday-better-but-still-lost",
