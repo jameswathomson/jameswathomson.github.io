@@ -2,7 +2,7 @@
 layout: post
 title: "T-Shirt Printing"
 date: 2026-12-07 01:04:14
-description: "A short summary of the post."
+description: "I have a lot of t-shirts and have spent loads on them in the past. Why not make my own? Here's how I did it!"
 categories: [Projects]
 tags: [project, t-shirts, printing, music]
 ---
