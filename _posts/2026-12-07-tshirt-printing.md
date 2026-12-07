@@ -3,7 +3,7 @@ layout: post
 title: "T-Shirt Printing"
 date: 2026-12-07 01:04:14
 description: "I have a lot of t-shirts, I've spent a fortune over the years on them and so I thought, why not make my own? This is how I did it!"
-categories: [Projects]
+categories: [T-Shirt Printing]
 tags: [project, t-shirts, printing, music]
 ---
 
