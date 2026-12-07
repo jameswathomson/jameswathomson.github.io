@@ -30,7 +30,58 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/videos/";
           },
-        },{id: "post-01-12-26-oxford-united-2-1-swfc-dirty-wednesday-better-but-still-lost",
+        },{id: "nav-about-me",
+          title: "About Me",
+          description: "",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/about-me/";
+          },
+        },{id: "post-t-shirt-printing",
+        
+          title: "T-Shirt Printing",
+        
+        description: "A short summary of the post.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/tshirt-printing/";
+          
+        },
+      },{id: "post-my-3d-printer",
+        
+          title: "My 3D Printer",
+        
+        description: "The evolving story of my 3d printing",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/my-3d-printer/";
+          
+        },
+      },{id: "post-test2",
+        
+          title: "test2",
+        
+        description: "A short summary of the post.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/test2/";
+          
+        },
+      },{id: "post-test",
+        
+          title: "test",
+        
+        description: "A short summary of the post.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/test/";
+          
+        },
+      },{id: "post-01-12-26-oxford-united-2-1-swfc-dirty-wednesday-better-but-still-lost",
         
           title: "01/12/26 Oxford United 2-1 SWFC: Dirty Wednesday better but still lost",
         
