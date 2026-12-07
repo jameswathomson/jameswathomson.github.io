@@ -4,7 +4,7 @@ title: "24/11/26 Stevenage 0-0 SWFC: Lots of running around and no end product"
 date: 2026-11-24 21:54:54
 description: The Owls continued their unbeaten run in the league under Challinor against a strong defensive Stevenage team but could have easily lost
 tags: sheffield-wednesday
-categories: podcast
+categories: Media
 podcast_guid: ac6ffecf-c138-43b5-b753-ae3c0bbb6b59
 ---
 

@@ -4,7 +4,7 @@ title: "27/10/26 SWFC 1-1 Cambridge: Baby steps forward"
 date: 2026-10-27 22:18:05
 description: Managerless Sheffield Wednesday took a little bit of a step forward by getting a draw against 6th place Cambridge United. An improved performance and something to build on for the new manager
 tags: sheffield-wednesday
-categories: podcast
+categories: Media
 podcast_guid: 935aee0d-09fc-42a9-ae9c-d46b492105ee
 ---
 

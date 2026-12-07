@@ -4,7 +4,7 @@ title: "25/08/26 SWFC 0-2 Wolverhampton Wanderers: Men against boys with no plan
 date: 2026-08-25 21:03:49
 description: Tough game against a team full of multi million pounds players but did we do enough?
 tags: sheffield-wednesday
-categories: podcast
+categories: Media
 podcast_guid: ad509caf-90e2-48a4-b48d-8735a0012bd9
 ---
 

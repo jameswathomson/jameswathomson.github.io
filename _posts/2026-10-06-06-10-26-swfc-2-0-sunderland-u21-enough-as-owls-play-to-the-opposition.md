@@ -4,7 +4,7 @@ title: "06/10/26 SWFC 2-0 Sunderland U21: Enough as Owls play to the opposition"
 date: 2026-10-06 20:09:18
 description: The owls keep up at the top of the division in the Jersey Mike's trophy with a display short of comfortable but enough
 tags: sheffield-wednesday
-categories: podcast
+categories: Media
 podcast_guid: b6d8657b-6bb1-40c6-9351-218c9a2b7c02
 ---
 

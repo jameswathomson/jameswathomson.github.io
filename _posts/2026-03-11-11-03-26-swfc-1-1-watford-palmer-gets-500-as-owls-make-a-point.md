@@ -4,7 +4,7 @@ title: "11/03/26 - SWFC 1-1 Watford: Palmer gets 500 as Owls make a point"
 date: 2026-03-11 06:15:00
 description: we nearly did it! Sheffield Wednesday. managed to get a point and were so close to getting a comfortable victory against a promotion chase in Watford
 tags: sheffield-wednesday
-categories: podcast
+categories: Media
 podcast_guid: 084133d8-4e77-4636-a709-9773cf7f933f
 ---
 

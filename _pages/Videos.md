@@ -3,9 +3,13 @@ layout: page
 permalink: /videos/
 title: Media
 description: Videos, shorts and podcasts
+subtitle: Video, photography, music and ideas from behind the camera.
+banner_image: /assets/img/media-banner.jpg
 nav: true
 nav_order: 3
 ---
+
+{% include page-banner.liquid %}
 
 <div class="media-intro">
   <p>Watch, listen and explore the things I'm creating.</p>
@@ -181,54 +185,51 @@ document.addEventListener("DOMContentLoaded", function () {
     }
   }
 
-  
-function renderVideos(containerId, items, isShort) {
+  function renderVideos(containerId, items, isShort) {
 
-  const container = document.getElementById(containerId);
-  const heading = container.previousElementSibling;
+    const container = document.getElementById(containerId);
+    const heading = container.previousElementSibling;
 
-  container.replaceChildren();
+    container.replaceChildren();
 
-  const latest = items.slice(0, 6);
+    const latest = items.slice(0, 6);
 
-  // Hide the heading and grid if there are no uploads
-  if (latest.length === 0) {
-    container.style.display = "none";
-    heading.style.display = "none";
-    return;
+    if (latest.length === 0) {
+      container.style.display = "none";
+      heading.style.display = "none";
+      return;
+    }
+
+    container.style.display = "";
+    heading.style.display = "";
+
+    latest.forEach(function (item) {
+
+      const card = document.createElement("div");
+      card.className = isShort
+        ? "media-short-card"
+        : "media-video-card";
+
+      const link = document.createElement("a");
+      link.href = item.url;
+      link.target = "_blank";
+      link.rel = "noopener noreferrer";
+
+      const image = document.createElement("img");
+      image.src = item.thumbnail;
+      image.alt = item.title;
+      image.loading = "lazy";
+
+      const title = document.createElement("p");
+      title.textContent = item.title;
+
+      link.appendChild(image);
+      link.appendChild(title);
+      card.appendChild(link);
+      container.appendChild(card);
+
+    });
   }
-
-  container.style.display = "";
-  heading.style.display = "";
-
-  latest.forEach(function (item) {
-
-    const card = document.createElement("div");
-    card.className = isShort
-      ? "media-short-card"
-      : "media-video-card";
-
-    const link = document.createElement("a");
-    link.href = item.url;
-    link.target = "_blank";
-    link.rel = "noopener noreferrer";
-
-    const image = document.createElement("img");
-    image.src = item.thumbnail;
-    image.alt = item.title;
-    image.loading = "lazy";
-
-    const title = document.createElement("p");
-    title.textContent = item.title;
-
-    link.appendChild(image);
-    link.appendChild(title);
-    card.appendChild(link);
-    container.appendChild(card);
-
-  });
-}
-
 
   channels.forEach(loadChannel);
 

@@ -5,7 +5,7 @@ title: "12/09/26 SWFC 0-0 Wigan: Flat but still top "
 date: 2026-09-12 16:44:38
 description: The owls put in a poor performance against a very game Wigan team and could have easily lost. better days ahead
 tags: sheffield-wednesday
-categories: podcast
+categories: Media
 podcast_guid: 0d9759c5-6a7a-4a02-8a5d-e92de3cca2a3
 ---
 

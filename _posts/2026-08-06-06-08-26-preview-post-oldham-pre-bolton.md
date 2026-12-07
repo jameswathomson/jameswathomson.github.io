@@ -4,7 +4,7 @@ title: "06/08/26 Preview: Post-Oldham, Pre-Bolton"
 date: 2026-08-06 13:44:45
 description: Got those post Oldham blues? Well I try and take a positive stance from sunny Crete where I've been following the action
 tags: sheffield-wednesday
-categories: podcast
+categories: Media
 podcast_guid: 40c2af94-1d07-45d1-92bd-894ecf460308
 ---
 

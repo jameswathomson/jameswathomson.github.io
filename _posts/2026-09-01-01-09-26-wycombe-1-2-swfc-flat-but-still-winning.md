@@ -5,7 +5,7 @@ title: "01/09/26 Wycombe 1-2 SWFC: Flat but still winning"
 date: 2026-09-01 21:39:39
 description: We were pretty flat after the high of Saturday but still did enough to bring home the points, but the Wednesday curse of injuries carries on
 tags: sheffield-wednesday
-categories: podcast
+categories: Media
 podcast_guid: bb034d14-ce9f-4bad-80d5-0d878686a429
 ---
 

@@ -4,7 +4,7 @@ title: "24/10/26 Doncaster 2-0 SWFC: Sideways and backwards"
 date: 2026-10-24 16:17:29
 description: The owls regress further with a hapless performance against Doncaster Rovers. Arse and elbow come to mind
 tags: sheffield-wednesday
-categories: podcast
+categories: Media
 podcast_guid: 3dcb2acf-bd42-4523-8e43-677d79f4708b
 ---
 

@@ -4,7 +4,7 @@ title: "18/04/26 SWFC 1-1 Charlton: Benny Hill Vs Keystone Cops"
 date: 2026-04-18 18:06:32
 description: Not the most beautiful of games against a poor Charlton side, and we felt cheated at the end as a win was in sight
 tags: sheffield-wednesday
-categories: podcast
+categories: Media
 podcast_guid: ee386f52-0b86-409a-8e28-42d2f824a2d2
 ---
 

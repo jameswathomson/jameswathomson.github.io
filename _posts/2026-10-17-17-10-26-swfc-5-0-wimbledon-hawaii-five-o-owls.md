@@ -4,7 +4,7 @@ title: "17/10/26 SWFC 5-0 Wimbledon: Hawaii five-o owls"
 date: 2026-10-17 17:06:21
 description: Never mind Honolulu we were in Hawaii today as everything clicked against the Dons
 tags: sheffield-wednesday
-categories: podcast
+categories: Media
 podcast_guid: bf1c22bd-dfde-4ec2-aca5-205789006d74
 ---
 

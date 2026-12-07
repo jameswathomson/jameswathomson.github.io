@@ -4,7 +4,7 @@ title: "15/08/26 Leyton Orient 1-2 SWFC: Sicknote Wednesday pass their first tes
 date: 2026-08-15 16:25:13
 description: The team that couldn't win a game for toffee, the player that couldn't score. The owls came through the test 2-1 at a trickier than expected Leyton Orient
 tags: sheffield-wednesday
-categories: podcast
+categories: Media
 podcast_guid: f41b1423-eaea-4d71-84a4-3d3530650b12
 ---
 

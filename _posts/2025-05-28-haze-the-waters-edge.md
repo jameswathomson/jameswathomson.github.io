@@ -3,8 +3,8 @@ layout: post
 title: Haze - The Waters Edge Review
 date: 2025-05-28 10:40:16
 description: Review of the 2024 studio album by Haze from Sheffield
-tags: ['progressive-rock', 'folk-rock', '2024']
-categories: ['music', 'album reviews']
+tags: ['progressive-rock', 'folk-rock']
+categories: ['Music']
 spotifyalbum: 1l8ICgTG4aZCTfo2oScf8x?si=qySohqlNS9CoqBnsrvIKQg   
 thumbnail: https://f4.bcbits.com/img/a2378762445_10.jpg
 ---

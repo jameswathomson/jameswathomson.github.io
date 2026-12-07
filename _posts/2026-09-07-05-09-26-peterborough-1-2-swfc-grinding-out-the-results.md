@@ -5,7 +5,7 @@ title: "05/09/26 Peterborough 1-2 SWFC: Grinding out the results"
 date: 2026-09-07 14:29:19
 description: The owls did enough with a solid performance to make it 3 wins in one week
 tags: sheffield-wednesday
-categories: podcast
+categories: Media
 podcast_guid: 95f65b71-1548-4693-91df-665498efc46f
 ---
 

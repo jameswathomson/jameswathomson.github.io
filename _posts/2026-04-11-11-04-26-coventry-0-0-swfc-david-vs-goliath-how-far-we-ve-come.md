@@ -4,7 +4,7 @@ title: "11/04/26 Coventry 0-0 SWFC: David Vs Goliath, how far We've come"
 date: 2026-04-11 13:57:50
 description: The season keeps getting better as we take on the likely champions at their own ground after getting battered at home.
 tags: sheffield-wednesday
-categories: podcast
+categories: Media
 podcast_guid: afd7d1c5-929f-450a-beb0-051943e3bb46
 ---
 

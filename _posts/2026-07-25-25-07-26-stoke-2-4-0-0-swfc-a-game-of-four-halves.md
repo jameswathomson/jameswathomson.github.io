@@ -4,7 +4,7 @@ title: "25/07/26 Stoke 2+4-0+0 SWFC: A game of four halves"
 date: 2026-07-25 15:33:55
 description: A decent run out, well actually two against championship opposition including Inglesson but the defensive frailties are still there
 tags: sheffield-wednesday
-categories: podcast
+categories: Media
 podcast_guid: c07fb80d-5a9d-47d5-a221-1fd87d5217bf
 ---
 

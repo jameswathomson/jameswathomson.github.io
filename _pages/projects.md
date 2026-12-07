@@ -3,11 +3,14 @@ layout: page
 title: Projects
 permalink: /projects/
 description: A growing collection of your cool projects.
+subtitle: Things I've designed, built, experimented with and brought to life.
+banner_image: /assets/img/projects-banner.jpg
 nav: true
 nav_order: 2
 display_categories: [work, fun]
 horizontal: false
 ---
+{% include page-banner.liquid %}
 
 <!-- pages/projects.md -->
 <div class="projects">

@@ -4,7 +4,7 @@ title: "20/08/26 SWFC 0-1 Bradford: Substance over style as the Owls league 1 ho
 date: 2026-08-20 21:26:41
 description: Fanfares, fireworks and former players but no magical start to life at home in league 1
 tags: sheffield-wednesday
-categories: podcast
+categories: Media
 podcast_guid: 4ac23eac-4d84-4792-97d8-464e034daba3
 ---
 

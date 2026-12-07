@@ -4,7 +4,7 @@ title: "25/04/26 Oxford 4-1 SWFC: Half-hearted, fiat-footed but the youth show t
 date: 2026-04-26 10:51:49
 description: The owls take a hammering away as the season comes to a close, but the future looks bright as Grainger gets his first professional goal
 tags: sheffield-wednesday
-categories: podcast
+categories: Media
 podcast_guid: 1b3c7ee2-d486-4497-a5fa-37c9c314be8c
 ---
 

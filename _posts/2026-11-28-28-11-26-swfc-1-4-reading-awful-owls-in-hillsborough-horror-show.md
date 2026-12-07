@@ -4,7 +4,7 @@ title: "28/11/26 SWFC 1-4 Reading: Awful Owls in Hillsborough horror show"
 date: 2026-11-28 17:26:27
 description: Sheffield Wednesday put in one of the worst performances of the last few years against a game reading. looking to bounce back.
 tags: sheffield-wednesday
-categories: podcast
+categories: Media
 podcast_guid: 71c88378-2769-49df-a5ed-9456ce8985dc
 ---
 

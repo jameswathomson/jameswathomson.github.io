@@ -4,7 +4,7 @@ title: "14/11/26 SWFC 3-0 Plymouth: Here we go. Goals and hot water"
 date: 2026-11-14 17:22:06
 description: What a great performance from the owls as the season starts here under Challinor
 tags: sheffield-wednesday
-categories: podcast
+categories: Media
 podcast_guid: 8c888226-f6e3-4f8c-bd96-6cb96599cea0
 giscus_comments: true
 ---

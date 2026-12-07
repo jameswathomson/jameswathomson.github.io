@@ -4,7 +4,7 @@ title: "14/03/26 - SWFC 0-2 Ipswich: Hirst the panto villain but she old Wednesd
 date: 2026-03-14 18:33:11
 description: The owls were undone by two late goals again as the large away following went home happy, but premiership they are not
 tags: sheffield-wednesday
-categories: podcast
+categories: Media
 podcast_guid: b09562f1-0193-48a4-b84f-fa01025d68d1
 ---
 

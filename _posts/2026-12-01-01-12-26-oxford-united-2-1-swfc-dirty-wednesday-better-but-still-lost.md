@@ -4,7 +4,7 @@ title: "01/12/26 Oxford United 2-1 SWFC: Dirty Wednesday better but still lost"
 date: 2026-12-01 21:59:43
 description: Five yellow cards in not a dirty game but despite a much improved showing the defence collapsed again
 tags: sheffield-wednesday
-categories: podcast
+categories: Media
 podcast_guid: 6017e87c-38b1-4310-9f50-7a5b8e9a40b3
 ---
 

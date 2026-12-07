@@ -4,7 +4,7 @@ title: "02/05/26 SWFC 2-1 West Bromwich Albion: Best day ever"
 date: 2026-05-02 14:09:52
 description: tbc
 tags: sheffield-wednesday
-categories: podcast
+categories: Media
 podcast_guid: 26e715ce-c411-45ce-81bb-113a0484df3b
 ---
 

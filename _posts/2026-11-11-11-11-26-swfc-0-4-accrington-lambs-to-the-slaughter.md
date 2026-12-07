@@ -4,7 +4,7 @@ title: "11/11/26 SWFC 0-4 Accrington: Lambs to the slaughter"
 date: 2026-11-11 21:20:46
 description: famously the advert said accrington Stanley who are they? well Sheffield Wednesday found out tonight as a very young inexperienced side. got well and truly hammered in the Jersey Mike's trophy
 tags: sheffield-wednesday
-categories: podcast
+categories: Media
 podcast_guid: 4fecc876-40e3-4287-ac0b-4f32a53f950b
 ---
 

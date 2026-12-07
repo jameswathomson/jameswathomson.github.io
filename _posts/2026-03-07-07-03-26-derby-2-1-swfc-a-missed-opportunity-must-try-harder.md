@@ -4,7 +4,7 @@ title: "07/03/26 - Derby 2-1 SWFC: A missed opportunity, must try harder"
 date: 2026-03-07 17:24:06
 description: The fans were again magnificent but as always the owls came up short. we scored again but we concede far too easily
 tags: sheffield-wednesday
-categories: podcast
+categories: Media
 podcast_guid: c91e10b2-8f20-4e10-9b2c-ad06eb317b6d
 ---
 

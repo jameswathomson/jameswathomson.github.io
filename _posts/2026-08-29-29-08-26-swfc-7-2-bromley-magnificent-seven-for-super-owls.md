@@ -5,7 +5,7 @@ title: "29/08/26 SWFC 7-2 Bromley: Magnificent seven for super Owls"
 date: 2026-08-29 16:16:04
 description: We saw Wednesday at their best and worst today as they absolutely battered Bromley
 tags: sheffield-wednesday
-categories: podcast
+categories: Media
 podcast_guid: 470aa51f-fae4-41a5-9d25-9297029cedae
 ---
 
