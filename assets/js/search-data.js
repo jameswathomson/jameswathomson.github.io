@@ -48,6 +48,17 @@ ninja.data = [{
             window.location.href = "/blog/2026/life-is-political/";
           
         },
+      },{id: "post-education-is-broken",
+        
+          title: "Education is Broken",
+        
+        description: "My thoughts on what&#39;s going right and wrong, and suggestions to fix it",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/Education-is-Broken/";
+          
+        },
       },{id: "post-t-shirt-printing",
         
           title: "T-Shirt Printing",
@@ -514,7 +525,7 @@ ninja.data = [{
         
           title: "20 years in Education",
         
-        description: "1970s Technology, does it hold up?",
+        description: "My fulfilling career in Further Education",
         section: "Posts",
         handler: () => {
           
