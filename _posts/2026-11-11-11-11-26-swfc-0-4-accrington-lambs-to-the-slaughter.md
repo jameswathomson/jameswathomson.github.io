@@ -6,6 +6,7 @@ description: famously the advert said accrington Stanley who are they? well Shef
 tags: sheffield-wednesday
 categories: Media
 podcast_guid: 4fecc876-40e3-4287-ac0b-4f32a53f950b
+thumbnail: /assets/img/5minview.png
 ---
 
 <img src="/assets/img/five-minute-view-banner.png" alt="Five Minute View From The Kop" style="width: 100%; height: auto;">

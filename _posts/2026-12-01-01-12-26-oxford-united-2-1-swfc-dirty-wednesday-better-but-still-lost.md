@@ -6,6 +6,7 @@ description: Five yellow cards in not a dirty game but despite a much improved s
 tags: sheffield-wednesday
 categories: Media
 podcast_guid: 6017e87c-38b1-4310-9f50-7a5b8e9a40b3
+thumbnail: /assets/img/5minview.png
 ---
 
 <img src="/assets/img/five-minute-view-banner.png" alt="Five Minute View From The Kop" style="width: 100%; height: auto;">

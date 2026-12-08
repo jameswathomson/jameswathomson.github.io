@@ -1,50 +1,129 @@
 ---
 layout: default
 ---
+
 <div class="post">
+
   <header class="post-header">
     {% if page.type == 'categories' %}
-      <h1 class="post-title"><i class="fa-solid fa-tag fa-sm"></i> {{ page.title }}</h1>
-      <p class="post-description">an archive of {{ page.collection_name }} in this category</p>
+      <h1 class="post-title">
+        <i class="fa-solid fa-tag fa-sm"></i> {{ page.title }}
+      </h1>
+      <p class="post-description">
+        an archive of {{ page.collection_name }} in this category
+      </p>
     {% elsif page.type == 'year' %}
-      <h1 class="post-title"><i class="fa-solid fa-calendar fa-sm"></i> {{ page.date | date: '%Y' }}</h1>
-      <p class="post-description">an archive of {{ page.collection_name }} from this year</p>
+      <h1 class="post-title">
+        <i class="fa-solid fa-calendar fa-sm"></i> {{ page.date | date: '%Y' }}
+      </h1>
+      <p class="post-description">
+        an archive of {{ page.collection_name }} from this year
+      </p>
     {% elsif page.type == 'tags' %}
-      <h1 class="post-title"><i class="fa-solid fa-hashtag fa-sm"></i> {{ page.title }}</h1>
-      <p class="post-description">an archive of {{ page.collection_name }} with this tag</p>
+      <h1 class="post-title">
+        <i class="fa-solid fa-hashtag fa-sm"></i> {{ page.title }}
+      </h1>
+      <p class="post-description">
+        an archive of {{ page.collection_name }} with this tag
+      </p>
     {% endif %}
   </header>
 
-  <article class="archive">
-  <div class="table-responsive">
-    <table class="table table-sm table-borderless">
-      {% for document in page.documents %}
-        <tr>
-          <th scope="row">{{ document.date | date: '%b %d, %Y' }}</th>
-          <td>
-            <div class="d-flex align-items-start">
-              {% if document.thumbnail %}
-                <img src="{{ document.thumbnail }}" alt="Thumbnail for {{ document.title }}" class="me-2" style="max-width: 150px; height: auto; margin-right: 20px;">
-              {% endif %}
-              <div>
-                {% if document.redirect == blank %}
-                  <a class="post-link" href="{{ document.url | relative_url }}">{{ document.title }}</a>
-                {% elsif document.redirect contains '://' %}
-                  <a class="post-link" href="{{ document.redirect }}" target="_blank">{{ document.title }}</a>
-                {% else %}
-                  <a class="post-link" href="{{ document.redirect | relative_url }}">{{ document.title }}</a>
-                {% endif %}
+  <ul class="post-list">
 
-                {% if document.description %}
-                  <div class="small text-muted">{{ document.description }}</div>
-                {% endif %}
-              </div>
+    {% for document in page.documents %}
+
+      {% if document.external_source == blank %}
+        {% assign read_time = document.content | number_of_words | divided_by: 180 | plus: 1 %}
+      {% else %}
+        {% assign read_time = document.feed_content | strip_html | number_of_words | divided_by: 180 | plus: 1 %}
+      {% endif %}
+
+      {% assign year = document.date | date: "%Y" %}
+      {% assign tags = document.tags | join: "" %}
+      {% assign categories = document.categories | join: "" %}
+
+      <li>
+
+        {% if document.thumbnail %}
+          <div class="row">
+            <div class="col-sm-9">
+        {% endif %}
+
+        <h3>
+          {% if document.redirect == blank %}
+            <a class="post-title" href="{{ document.url | relative_url }}">
+              {{ document.title }}
+            </a>
+          {% elsif document.redirect contains '://' %}
+            <a class="post-title" href="{{ document.redirect }}" target="_blank">
+              {{ document.title }}
+            </a>
+          {% else %}
+            <a class="post-title" href="{{ document.redirect | relative_url }}">
+              {{ document.title }}
+            </a>
+          {% endif %}
+        </h3>
+
+        {% if document.description %}
+          <p>{{ document.description }}</p>
+        {% endif %}
+
+        <p class="post-meta">
+          {{ read_time }} min read &nbsp; &middot; &nbsp;
+          {{ document.date | date: '%B %d, %Y' }}
+          {% if document.external_source %}
+            &nbsp; &middot; &nbsp; {{ document.external_source }}
+          {% endif %}
+        </p>
+
+        <p class="post-tags">
+
+          <a href="{{ year | prepend: '/blog/' | relative_url }}">
+            <i class="fa-solid fa-calendar fa-sm"></i> {{ year }}
+          </a>
+
+          {% if tags != "" %}
+            &nbsp; &middot; &nbsp;
+            {% for tag in document.tags %}
+              <a href="{{ tag | slugify | prepend: '/blog/tag/' | relative_url }}">
+                <i class="fa-solid fa-hashtag fa-sm"></i> {{ tag }}
+              </a>
+              {% unless forloop.last %}&nbsp;{% endunless %}
+            {% endfor %}
+          {% endif %}
+
+          {% if categories != "" %}
+            &nbsp; &middot; &nbsp;
+            {% for category in document.categories %}
+              <a href="{{ category | slugify | prepend: '/blog/category/' | append: '/' | relative_url }}">
+                <i class="fa-solid fa-tag fa-sm"></i> {{ category }}
+              </a>
+              {% unless forloop.last %}&nbsp;{% endunless %}
+            {% endfor %}
+          {% endif %}
+
+        </p>
+
+        {% if document.thumbnail %}
             </div>
-          </td>
-        </tr>
-      {% endfor %}
-    </table>
-  </div>
-</article>
+
+            <div class="col-sm-3">
+              <img
+                class="card-img"
+                src="{{ document.thumbnail | relative_url }}"
+                style="object-fit: contain; height: 150px"
+                alt="{{ document.title }}"
+              >
+            </div>
+          </div>
+        {% endif %}
+
+      </li>
+
+    {% endfor %}
+
+  </ul>
 
 </div>

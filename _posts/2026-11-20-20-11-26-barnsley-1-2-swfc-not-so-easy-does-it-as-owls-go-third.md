@@ -6,6 +6,7 @@ description: Sheffield Wednesday made very hard work of a game against almost bo
 tags: sheffield-wednesday
 categories: Media
 podcast_guid: fb1bbce6-39ee-4e81-8949-7f4ed77121f8
+thumbnail: /assets/img/5minview.png
 ---
 
 <img src="/assets/img/five-minute-view-banner.png" alt="Five Minute View From The Kop" style="width: 100%; height: auto;">

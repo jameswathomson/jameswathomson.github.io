@@ -1485,3 +1485,23 @@ figure.cover {
     width: 90px;
   }
 }
+
+.blog-categories {
+  display: flex;
+  align-items: flex-start;
+  gap: 30px;
+}
+
+.blog-categories .blog-filter-label {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  white-space: nowrap;
+  font-weight: 600;
+}
+
+.blog-categories .blog-filter-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}

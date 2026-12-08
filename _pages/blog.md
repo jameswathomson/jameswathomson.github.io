@@ -77,19 +77,21 @@ pagination:
   </details>
 
   {% assign sorted_categories = site.categories | sort %}
-  <details class="blog-filter-group">
-    <summary>
-      <span>Categories</span>
-      <span class="blog-filter-count">{{ sorted_categories.size }}</span>
-    </summary>
-    <div class="blog-filter-links">
-      {% for category in sorted_categories %}
-        <a href="{{ category[0] | slugify | prepend: '/blog/category/' | append: '/' | relative_url }}">
-          {{ category[0] }}
-        </a>
-      {% endfor %}
-    </div>
-  </details>
+
+<div class="blog-filter-group blog-categories">
+  <div class="blog-filter-label">
+    <span>Categories</span>
+    <span class="blog-filter-count">{{ sorted_categories.size }}</span>
+  </div>
+
+  <div class="blog-filter-links">
+    {% for category in sorted_categories %}
+      <a href="{{ category[0] | slugify | prepend: '/blog/category/' | append: '/' | relative_url }}">
+        {{ category[0] }}
+      </a>
+    {% endfor %}
+  </div>
+</div>
 
   {% assign years = "" | split: "" %}
   {% for post in site.posts %}

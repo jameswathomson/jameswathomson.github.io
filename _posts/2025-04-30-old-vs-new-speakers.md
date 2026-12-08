@@ -5,7 +5,7 @@ date: 2025-04-30 16:40:16
 description: 1970s Technology, does it hold up?
 tags: ['hi-fi', 'retro']
 categories: ['Music', 'Technology']
-thumbnail: https://www.diyaudio.com/forums/attachments/multi-way/323189d1357929498-celestion-ditton-44-sounding-muddy-celestion_ditton_44-loudspeakers-speaker-002-jpg
+thumbnail: /assets/img/music.png
 giscus_comments: true
 ---
 

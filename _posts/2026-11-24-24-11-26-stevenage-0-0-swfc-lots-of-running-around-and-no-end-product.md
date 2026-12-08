@@ -6,6 +6,7 @@ description: The Owls continued their unbeaten run in the league under Challinor
 tags: sheffield-wednesday
 categories: Media
 podcast_guid: ac6ffecf-c138-43b5-b753-ae3c0bbb6b59
+thumbnail: /assets/img/5minview.png
 ---
 
 <img src="/assets/img/five-minute-view-banner.png" alt="Five Minute View From The Kop" style="width: 100%; height: auto;">

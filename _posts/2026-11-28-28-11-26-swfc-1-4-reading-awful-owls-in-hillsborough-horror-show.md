@@ -6,6 +6,7 @@ description: Sheffield Wednesday put in one of the worst performances of the las
 tags: sheffield-wednesday
 categories: Media
 podcast_guid: 71c88378-2769-49df-a5ed-9456ce8985dc
+thumbnail: /assets/img/5minview.png
 ---
 
 <img src="/assets/img/five-minute-view-banner.png" alt="Five Minute View From The Kop" style="width: 100%; height: auto;">
