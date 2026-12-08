@@ -1,11 +1,10 @@
 ---
 layout: page
-title: project 3 with very long name
-description: a project that redirects to another website
-img: assets/img/7.jpg
-redirect: https://unsplash.com
+title: DIY & Home
+description: My exploits building stuff with tools other than a keyboard
+img: assets/img/DIY.png
 importance: 3
-category: work
+category: DIY & Home
 ---
 
 Every project has a beautiful feature showcase page.

@@ -7,50 +7,124 @@ categories: [T-Shirt Printing]
 tags: [project, t-shirts, printing, music]
 ---
 
-## Introduction
-
-I like a load of bands that produced music in the early 1970's, some do not exist anymore. I like to wear shirts from my favourite bands and some of these early ones either do not exist or you can buy one off a craft website for an excessive fee. I decided to revisit printing my own shirts after some very poor experimentation in the early days of home colour printing.
-
-## Colour Printing
-
-I had a very old HP Laserjet colour printer that cost me £70 over 20 years ago. It was in very poor printing condition and needed taking apart to get it back printing crisp and fast, but it's quite a big job that I have experienced before and so I was reluctant to take it on. My brother had just bought a new home office inkjet printer which was pretty quick, inexpensive and very fast so I started to research what options for a new printer that could be a useful part of the workshop. I wanted to print standard documents, photos, shirts and stickers. I had worked previously in signmaking and so understood that some form of plotter/cutter would be useful.
-
-I settled on an Epson Ink-tank printer. These are the next generation of printers that do not dry up, and actually instead of the expensive multi-colour cartridges they can be topped up with bottles of ink for a very cheap cost. They print on gloyy paper (photos), heat transfer vinyl (t-shirts) and adhesive-backed vinyl (stickers). It all seemed too good to be true, and the printer itself was only £140.
-
-## Cutting
-
-Coupled with this I bought a second-hand Cricut Air curring machine from Ebay for £60. This takes A4 width sheets but much longer. I can feed it paper, card, and HTV (Heat Transfer Vinyl). It uses a free bit of software that prints registration markers when the artwork is printed, and automatically knows where to cut on an image, or you can design your own in the software or apps like Illustrator. This means I can get my own artwork onto HTV and then cut it out before applying with a heat press.
-
-## Heat Transfer
-
-I initially used an iron, but it doesn't heat a large area and can be a bit hit and miss. I opted for a HTVRONT Heat Press Machine which was £70 and has a 10" squared surface, temperature set and timer, so each print is perfect every time.
-
-## Vinyl
-
-There are two main types of HTV Vinyl, white and black. The white shirt vinyl is basically transparent and uses the short colour to show the ink off. The black shirt vinyl is white and so the print is very vibrant. Of course having a Cricut I can just cut plain HTV in many colours. I have silver and gold, and can also get fluorescent and illuminous.
-
-## Issues
-
-Issues I have had whilst getting a decent workflow are:
-
-**Vinyl peeling off** - this isn't much of an issue now I have the heat press machine, as long as I make sure that all the edges have had 20 seconds of 300F through a teflon protective sheet which comes with the vinyl.
-
-**Washing** - this is something we have to watch out for, ideally shirts are washed inside out, 30c and on a lower spin such as 800rpm. A couple of shirts went in at 60c 1400rpm and started to peel but were rescued by pressing again
-
-**Centring** - The trick is to fold the shirt in two and give it a quick press. That will then give you a centre line to work from
-
-**Smaller cuts and odd shapes** - I bought some reusable transfer vinyl to make it easier to apply shapes with lots of cuts e.g. text
-
 ## My Shirts
 
-Here are projects I have made, this page will be extended as I make more
+Here are some of the projects I have made so far. This page will be extended as I make more.
 
-| Arzachel - Self-titled                                                                                                                                                                                                                                                                                                                                                                               | Haze - C'est la vie                                                                                                                                                                                                                                                                                   | Jeff Buckley                                                                                                                                                                       | Egg - Egg                                                                                                                                                                                 |
-| ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| This was the first shirt I made. I made it as the band only made one album in 1969 but then became Egg who were one of the early forerunners in Canterbury Prog. I printed a revised version of the cover in blue and black with a cut to match the odd border. I then added cut silver HTV for the logos and back print, with sleeve logos. It's a complete one-off and one of my favourite shirts. | Haze are a local fantastic band that have been going almost 50 years. I thought that their album C'est la vie would be a good one to recreate as it was all cut vinyl, so I could make a much larger print. I like the way it came out although the print is a bit too big, even shown on a 2xl shirt | My daughter requested a sillhouette-style shirt so I pasted an image of Jeff into Illustrator and did an auto trace. The print could be larger as it was just cutting black vinyl. | I love the early 1970's band Egg, and as they are no longer around shirts are hard to come by. I took the album cover and printed the case and broken eggs. For the title I used gold HTV |
-| ![image](/assets/img/pasted_20261207-015006.png)![image](/assets/img/pasted_20261207-015714.png)                                                                                                                                                                                                                                                                                                 | ![image](/assets/img/pasted_20261207-015322.png)                                                                                                                                                                                                                                                    | ![image](/assets/img/pasted_20261207-015618.png)                                                                                                                                 | ![image](/assets/img/pasted_20261207-015756.png)                                                                                                                                        |
+<div class="row row-cols-1 row-cols-md-2 g-4">
 
-| PFM -<br>**Storia di un minuto**                                                                                                                                                                                                                                                                                              | National Health - National Health                                                                                                                                                      | Here and Now - Fantasy Shift                                                                                                                                                                                           | Backrooms - Captain Clark                                                                                                                                                                                    |
-| ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| PFM are still around and have a couple of shirts but their early 1970's classic Italian prog albums have iconic artwork and so I tasked AI with generating a landscape version of the cover which I printed at A4, and gold HTV for the band logo. This is one of the most beautiful shirts I made, on a burgundy background. | Another Canterbury band with no available shirts. I used an AI revised version of the cover in landscape mode and then cut the logo in black above which gave a very good sized print. | An offshoot of the psychadellic band Gong, Here and Now headed into the 1980s with a reggae and electronica-tinged prog classic. The album is bright blue with a posterised image which I printed, with cut text above | My son loves the Backrooms film and the shirts for it are very expensive so I made a variation on them with the full store logo on the front and 'Everything Must Go' on the back. He wears it all the time. |
-| ![image](/assets/img/pasted_20261207-020729.png)                                                                                                                                                                                                                                                                            | ![image](/assets/img/pasted_20261207-020623.png)                                                                                                                                     | ![image](/assets/img/pasted_20261207-020602.png)                                                                                                                                                                     | ![image](/assets/img/pasted_20261207-021021.png)![image](/assets/img/pasted_20261207-021047.png)                                                                                                         |
+  <!-- Arzachel -->
+  <div class="col">
+    <div class="card h-100 hoverable">
+      <div class="card-body">
+        <h3 class="card-title">Arzachel – Self-titled</h3>
+        <p>This was the first shirt I made. I made it as the band only made one album in 1969 but then became Egg, who were one of the early forerunners in Canterbury Prog. I printed a revised version of the cover in blue and black with a cut to match the odd border. I then added cut silver HTV for the logos and back print, with sleeve logos. It's a complete one-off and one of my favourite shirts.</p>
+      </div>
+      <div class="row g-2 px-3 pb-3">
+        <div class="col-6">
+          <img src="/assets/img/pasted_20261207-015006.png" class="img-fluid rounded" alt="Arzachel shirt front">
+        </div>
+        <div class="col-6">
+          <img src="/assets/img/pasted_20261207-015714.png" class="img-fluid rounded" alt="Arzachel shirt back">
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Haze -->
+  <div class="col">
+    <div class="card h-100 hoverable">
+      <div class="card-body">
+        <h3 class="card-title">Haze – C'est la vie</h3>
+        <p>Haze are a local fantastic band that have been going almost 50 years. I thought that their album C'est la vie would be a good one to recreate as it was all cut vinyl, so I could make a much larger print. I like the way it came out although the print is a bit too big, even shown on a 2XL shirt.</p>
+      </div>
+      <div class="px-3 pb-3">
+        <img src="/assets/img/pasted_20261207-015322.png" class="img-fluid rounded" alt="Haze C'est la vie shirt">
+      </div>
+    </div>
+  </div>
+
+  <!-- Jeff Buckley -->
+  <div class="col">
+    <div class="card h-100 hoverable">
+      <div class="card-body">
+        <h3 class="card-title">Jeff Buckley</h3>
+        <p>My daughter requested a silhouette-style shirt so I pasted an image of Jeff into Illustrator and did an auto trace. The print could be larger as it was just cutting black vinyl.</p>
+      </div>
+      <div class="px-3 pb-3">
+        <img src="/assets/img/pasted_20261207-015618.png" class="img-fluid rounded" alt="Jeff Buckley shirt">
+      </div>
+    </div>
+  </div>
+
+  <!-- Egg -->
+  <div class="col">
+    <div class="card h-100 hoverable">
+      <div class="card-body">
+        <h3 class="card-title">Egg – Egg</h3>
+        <p>I love the early 1970's band Egg, and as they are no longer around shirts are hard to come by. I took the album cover and printed the case and broken eggs. For the title I used gold HTV.</p>
+      </div>
+      <div class="px-3 pb-3">
+        <img src="/assets/img/pasted_20261207-015756.png" class="img-fluid rounded" alt="Egg shirt">
+      </div>
+    </div>
+  </div>
+
+  <!-- PFM -->
+  <div class="col">
+    <div class="card h-100 hoverable">
+      <div class="card-body">
+        <h3 class="card-title">PFM – Storia di un minuto</h3>
+        <p>PFM are still around and have a couple of shirts but their early 1970's classic Italian prog albums have iconic artwork and so I tasked AI with generating a landscape version of the cover which I printed at A4, and gold HTV for the band logo. This is one of the most beautiful shirts I made, on a burgundy background.</p>
+      </div>
+      <div class="px-3 pb-3">
+        <img src="/assets/img/pasted_20261207-020729.png" class="img-fluid rounded" alt="PFM shirt">
+      </div>
+    </div>
+  </div>
+
+  <!-- National Health -->
+  <div class="col">
+    <div class="card h-100 hoverable">
+      <div class="card-body">
+        <h3 class="card-title">National Health – National Health</h3>
+        <p>Another Canterbury band with no available shirts. I used an AI revised version of the cover in landscape mode and then cut the logo in black above which gave a very good sized print.</p>
+      </div>
+      <div class="px-3 pb-3">
+        <img src="/assets/img/pasted_20261207-020623.png" class="img-fluid rounded" alt="National Health shirt">
+      </div>
+    </div>
+  </div>
+
+  <!-- Here and Now -->
+  <div class="col">
+    <div class="card h-100 hoverable">
+      <div class="card-body">
+        <h3 class="card-title">Here and Now – Fantasy Shift</h3>
+        <p>An offshoot of the psychedelic band Gong, Here and Now headed into the 1980s with a reggae and electronica-tinged prog classic. The album is bright blue with a posterised image which I printed, with cut text above.</p>
+      </div>
+      <div class="px-3 pb-3">
+        <img src="/assets/img/pasted_20261207-020602.png" class="img-fluid rounded" alt="Here and Now shirt">
+      </div>
+    </div>
+  </div>
+
+  <!-- Backrooms -->
+  <div class="col">
+    <div class="card h-100 hoverable">
+      <div class="card-body">
+        <h3 class="card-title">Backrooms – Captain Clark</h3>
+        <p>My son loves the Backrooms film and the shirts for it are very expensive so I made a variation on them with the full store logo on the front and 'Everything Must Go' on the back. He wears it all the time.</p>
+      </div>
+      <div class="row g-2 px-3 pb-3">
+        <div class="col-6">
+          <img src="/assets/img/pasted_20261207-021021.png" class="img-fluid rounded" alt="Backrooms shirt front">
+        </div>
+        <div class="col-6">
+          <img src="/assets/img/pasted_20261207-021047.png" class="img-fluid rounded" alt="Backrooms shirt back">
+        </div>
+      </div>
+    </div>
+  </div>
+
+</div>

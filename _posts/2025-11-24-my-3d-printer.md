@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "My 3D Printer"
-date: 2026-12-06 00:36:38
+date: 2025-11-24 00:36:38
 description: "The evolving story of my 3d printing from my first experience of it to my home lab"
 categories: [3D Printing]
 tags: [project, 3d-printing, flashforge, ad5x, 3d-design]
@@ -33,7 +33,13 @@ The 3d printer needs to convert the 3mf file into a series of g-codes which cont
 
 Some prints take several hours and so I set it up and print overnight. Most print fine, as long as you keep the plate clean and level.
 
-![](/assets/img/202612Mo-005129.png)
+<div class="row justify-content-center">
+  <div class="col-12">
+    <img src="/assets/img/202612Mo-005129.png"
+         class="img-fluid rounded"
+         alt="3D printer slicer software">
+  </div>
+</div>
 
 When I first got the printer, I printed a frame for it and bought an enclosure kit. It's completely transformed it as you can see from the before and after photos here. What the enclosure gives me as well as it looking a much more substantial bit of kit is a stable printing environment, both temperature and dust-free, and also cuts down on the noise which is minimal. I also added a camera and led light strip which work directly from the software i.e. they can be switched on and off by g-codes. I can monitor the print from a mobile app anywhere in the world, and have also added the camera to [Homepage](https://gethomepage.dev/)
 

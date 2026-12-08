@@ -1,10 +1,10 @@
 ---
 layout: page
-title: project 5
-description: a project with a background image
-img: assets/img/1.jpg
-importance: 3
-category: fun
+title: Electronics
+description: Keeping my hand in with electronics
+img: assets/img/electronics.png
+importance: 5
+category: Electronics
 ---
 
 Every project has a beautiful feature showcase page.

@@ -16,9 +16,16 @@ nav_order: 3
 </div>
 
 <section class="media-channel">
+<div class="media-page-header">
+  <img src="/assets/img/JamieTLens.png"
+       alt="Jamie T Lens">
+
+  <div class="media-page-intro">
   <h2>Jamie T Lens</h2>
   <p>Photography, live music and other visual projects.</p>
-
+  <p>This was my first channel and ended up with a lot of gig footage on it. I now occasionally record local bands in full, and make sure I get a least one short per band per gig. I know people say it's annoying when people film gigs, but this is a timeline of memories for me.</p>
+  </div>
+</div>
   <h3>Latest videos</h3>
   <div class="media-video-grid" id="jamie-videos">
     <p>Loading videos...</p>
@@ -33,9 +40,16 @@ nav_order: 3
 </section>
 
 <section class="media-channel">
-  <h2>Five Minute View From The Kop</h2>
-  <p>Sheffield Wednesday, football chat, match reactions and podcast episodes.</p>
+<div class="media-page-header">
+  <img src="/assets/img/logo v2 trans.png"
+       alt="Five Minute View From The Kop">
 
+  <div class="media-page-intro">
+    <h2>Five Minute View From The Kop</h2>
+    <p>Sheffield Wednesday, football chat, match reactions and podcast episodes.</p>
+    <p>I built this channel from my Spotify podcast which I started at the beginning of the 2024-5 season. I was keen to speak to someone after a 4-0 win and rang up a national station. Afterwards I decided that there was a gap in the market, and wanted to leave some legacy.</p>
+  </div>
+</div>
   <h3>Latest videos</h3>
   <div class="media-video-grid" id="kop-videos">
     <p>Loading videos...</p>
@@ -50,9 +64,16 @@ nav_order: 3
 </section>
 
 <section class="media-channel">
+<div class="media-page-header">
+  <img src="/assets/img/Echoes_of_Perception.png"
+       alt="Echoes of Perception">
+
+  <div class="media-page-intro">
   <h2>Echoes of Perception</h2>
   <p>Drone footage, landscapes, travel and visual explorations.</p>
-
+  <p>This channel started after I got my DJI Mini 4 Pro drone, and wanted somewhere to put the footage. I've coupled it with some ground views since.</p>
+  </div>
+</div>
   <h3>Latest videos</h3>
   <div class="media-video-grid" id="echoes-videos">
     <p>Loading videos...</p>

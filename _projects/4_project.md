@@ -1,10 +1,11 @@
 ---
 layout: page
-title: project 4
-description: another without an image
-img:
-importance: 3
-category: fun
+title: Vlogging & Media
+description: My Podcast and Vlogs
+img: assets/img/vlog.png
+importance: 4
+redirect: /videos/
+category: Vlogging & Media
 ---
 
 Every project has a beautiful feature showcase page.

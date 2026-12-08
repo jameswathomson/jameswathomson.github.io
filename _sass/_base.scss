@@ -1419,14 +1419,69 @@ figure.cover {
 }
 .float-left {
   float: left;
-  width: 30%;
+  height: 300px;
+  width: auto;
+  max-width: 45%;
+  object-fit: contain;
   margin: 0 15px 10px 0;
 }
+
 .float-right {
   float: right;
-  width: 30%;
+  height: 300px;
+  width: auto;
+  max-width: 45%;
+  object-fit: contain;
   margin: 0 0 10px 15px;
 }
 .clear-float {
   clear: both;
+}
+
+.project-post-card {
+  border-top: 4px solid var(--global-theme-color);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.project-post-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12);
+}
+
+.project-post-card .card-title {
+  color: var(--global-theme-color);
+}
+
+.media-page-header {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  margin-bottom: 40px;
+}
+
+.media-page-header img {
+  width: 180px;
+  height: auto;
+  flex-shrink: 0;
+}
+
+.media-page-intro h2 {
+  margin-top: 0;
+  margin-bottom: 12px;
+}
+
+.media-page-intro p {
+  margin-bottom: 0;
+  font-size: 1.2rem;
+}
+
+@media (max-width: 576px) {
+  .media-page-header {
+    align-items: flex-start;
+    gap: 15px;
+  }
+
+  .media-page-header img {
+    width: 90px;
+  }
 }
