@@ -6,6 +6,7 @@ description: Navigating whole body health
 tags: ['mental-health', 'physical-health', 'stress', 'work-life-balance']
 categories: Health
 thumbnail: https://clipart-library.com/img/83576.jpg
+giscus_comments: true
 ---
 
 Have you ever wondered why you aren't feeling as physically and mentally as good as before? You might be suffering from from health creep.

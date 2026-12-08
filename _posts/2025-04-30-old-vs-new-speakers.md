@@ -6,6 +6,7 @@ description: 1970s Technology, does it hold up?
 tags: ['hi-fi', 'retro']
 categories: ['Music', 'Technology']
 thumbnail: https://www.diyaudio.com/forums/attachments/multi-way/323189d1357929498-celestion-ditton-44-sounding-muddy-celestion_ditton_44-loudspeakers-speaker-002-jpg
+giscus_comments: true
 ---
 
 Recently my daughter developed a keen urge to buy a turntable and some vinyl, and then asked me how much I may have stored away. This ended up with me bringing 5 boxes down from the loft, followed by my own turntable which disappeared away when the kids were younger. I also have some vintage Celestion speakers which I replaced the tweeter coils on, and a brilliant metal key tape deck that just needs the belts replacing. These are coupled up to a Japanese Pioneer analogue amplifier making all of the kit within the 1970's. The only later addition I have is a twin DAC Cambridge Audio CD player.

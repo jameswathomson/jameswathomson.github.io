@@ -7,6 +7,7 @@ subtitle: Video, photography, music and ideas from behind the camera.
 banner_image: /assets/img/media-banner.jpg
 nav: true
 nav_order: 3
+giscus_comments: true
 ---
 
 {% include page-banner.liquid %}

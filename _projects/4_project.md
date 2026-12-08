@@ -6,6 +6,7 @@ img: assets/img/vlog.png
 importance: 4
 redirect: /videos/
 category: Vlogging & Media
+giscus_comments: true
 ---
 
 Every project has a beautiful feature showcase page.

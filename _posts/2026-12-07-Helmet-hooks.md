@@ -5,6 +5,7 @@ date: 2026-12-04 00:36:38
 description: "Solving a space problem"
 categories: [3D Printing]
 tags: [project, 3d-printing, motorcycling, 3d-design]
+giscus_comments: true
 ---
 
 ## Introduction

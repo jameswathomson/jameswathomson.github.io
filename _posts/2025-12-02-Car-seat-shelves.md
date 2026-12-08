@@ -5,6 +5,7 @@ date: 2025-12-02 00:36:38
 description: "The problem with cars and kids"
 categories: [3D Printing]
 tags: [project, 3d-printing, automotive, 3d-design]
+giscus_comments: true
 ---
 
 ## The Problem

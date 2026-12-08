@@ -5,6 +5,7 @@ date: 2026-12-08 00:23:42
 description: "Love it or hate it our lives are shaped by politics"
 categories: [Personal]
 tags: [politics]
+giscus_comments: true
 ---
 
 ## Introduction

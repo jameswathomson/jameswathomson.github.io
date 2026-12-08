@@ -5,6 +5,7 @@ date: 2025-11-24 00:36:38
 description: "The evolving story of my 3d printing from my first experience of it to my home lab"
 categories: [3D Printing]
 tags: [project, 3d-printing, flashforge, ad5x, 3d-design]
+giscus_comments: true
 ---
 
 ## Introduction

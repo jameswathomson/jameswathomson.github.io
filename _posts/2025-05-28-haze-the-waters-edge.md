@@ -7,6 +7,7 @@ tags: ['progressive-rock', 'folk-rock']
 categories: ['Music']
 spotifyalbum: 1l8ICgTG4aZCTfo2oScf8x?si=qySohqlNS9CoqBnsrvIKQg   
 thumbnail: https://f4.bcbits.com/img/a2378762445_10.jpg
+giscus_comments: true
 ---
 
 <img title="" src="https://f4.bcbits.com/img/a2378762445_10.jpg" alt=" " data-align="inline" width="650">

@@ -6,6 +6,7 @@ description: Getting Started with Ancestry, why I decided to create a family tre
 tags: genealogy
 categories: Personal
 thumbnail: https://thinktv.org/wp-content/uploads/2020/05/Edited-FamilyTree-1-724x1024.png 
+giscus_comments: true
 ---
 
 ![](https://img.freepik.com/premium-vector/hand-drawn-family-tree-illustrated_23-2149142546.jpg)

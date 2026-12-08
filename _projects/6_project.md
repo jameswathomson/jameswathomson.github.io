@@ -5,76 +5,40 @@ description: Embracing technology at home
 img: assets/img/tech.png
 importance: 6
 category: Server & Technology
+giscus_comments: true
 ---
 
-Every project has a beautiful feature showcase page.
-It's easy to include images in a flexible 3-column grid format.
-Make your photos 1/3, 2/3, or full width.
+## Introduction
 
-To give your project a background in the portfolio page, just add the img tag to the front matter like so:
+I'm not what we call a digital native i.e. I am older than the internet and did not use computers growing up. I could see the huge potential of them and did embrace them as soon as the home market appeared in the early 1980's as I left school and went to college. I had a ZX Spectrum and spent a huge amount of time honing my programming skills firstly typing in those programs from magazines and eventually submitting my own to be published.
 
-    ---
-    layout: page
-    title: project
-    description: a project with a background image
-    img: /assets/img/12.jpg
-    ---
+I got my first 'PC' much later in 1997, costing £1000 but with a £200 disciunt as I worked for Comet at the time. It had a Cyrix processor, 166Mhz and a 1.2Gb hard drive. It came with Windows XP and a CD for connecting to the internet. It was £15 plus the cost of a phone call to get on there and the number was added to 'friends and family' to make it cheaper. I was regularly told to get off the line by my mum as nobody could get through on the phone.
 
-<div class="row">
-    <div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid loading="eager" path="assets/img/1.jpg" title="example image" class="img-fluid rounded z-depth-1" %}
+Having been to college to learn programming, and my time on the Spectrum from that point on I was looking for ways for this PC to showcase what it could do. Via lots of upgrades (Trigger's broom?) it now stands as a Ryzen 5, 32Gb, RTX 2060 Super and around 20Tb of drive space on a 1Gb internet so it's more than capable of doing stuff. I also have my laptop which is more comfortable to use in the room.
+
+The great thing about technology is that a lot of it is free/low cost but needs a lot of knowledge. In the age of AI and the internet we have expert advice on hand to guide us, we just need to embrace it.
+
+Here I will post updates on the exciting things I am doing with technology.
+
+## Latest Updates
+
+{% assign related_posts = site.posts | where_exp: "post", "post.tags contains 'Technology'" | sort: "date" | reverse %}
+
+<div class="row row-cols-1 row-cols-md-2">
+  {% for post in related_posts %}
+    <div class="col mb-4">
+      <a href="{{ post.url | relative_url }}" class="text-decoration-none">
+        <div class="card h-100 hoverable project-post-card">
+          {% if post.img %}
+            {% include figure.liquid path=post.img alt=post.title class="card-img-top" %}
+          {% endif %}
+          <div class="card-body">
+            <h3 class="card-title">{{ post.title }}</h3>
+            <p class="text-muted small">{{ post.date | date: "%-d %B %Y" }}</p>
+            <p class="card-text">{{ post.description | default: post.excerpt | strip_html | truncate: 140 }}</p>
+          </div>
+        </div>
+      </a>
     </div>
-    <div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid loading="eager" path="assets/img/3.jpg" title="example image" class="img-fluid rounded z-depth-1" %}
-    </div>
-    <div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid loading="eager" path="assets/img/5.jpg" title="example image" class="img-fluid rounded z-depth-1" %}
-    </div>
+  {% endfor %}
 </div>
-<div class="caption">
-    Caption photos easily. On the left, a road goes through a tunnel. Middle, leaves artistically fall in a hipster photoshoot. Right, in another hipster photoshoot, a lumberjack grasps a handful of pine needles.
-</div>
-<div class="row">
-    <div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid loading="eager" path="assets/img/5.jpg" title="example image" class="img-fluid rounded z-depth-1" %}
-    </div>
-</div>
-<div class="caption">
-    This image can also have a caption. It's like magic.
-</div>
-
-You can also put regular text between your rows of images.
-Say you wanted to write a little bit about your project before you posted the rest of the images.
-You describe how you toiled, sweated, _bled_ for your project, and then... you reveal its glory in the next row of images.
-
-<div class="row justify-content-sm-center">
-    <div class="col-sm-8 mt-3 mt-md-0">
-        {% include figure.liquid path="assets/img/6.jpg" title="example image" class="img-fluid rounded z-depth-1" %}
-    </div>
-    <div class="col-sm-4 mt-3 mt-md-0">
-        {% include figure.liquid path="assets/img/11.jpg" title="example image" class="img-fluid rounded z-depth-1" %}
-    </div>
-</div>
-<div class="caption">
-    You can also have artistically styled 2/3 + 1/3 images, like these.
-</div>
-
-The code is simple.
-Just wrap your images with `<div class="col-sm">` and place them inside `<div class="row">` (read more about the <a href="https://getbootstrap.com/docs/4.4/layout/grid/">Bootstrap Grid</a> system).
-To make images responsive, add `img-fluid` class to each; for rounded corners and shadows use `rounded` and `z-depth-1` classes.
-Here's the code for the last row of images above:
-
-{% raw %}
-
-```html
-<div class="row justify-content-sm-center">
-  <div class="col-sm-8 mt-3 mt-md-0">
-    {% include figure.liquid path="assets/img/6.jpg" title="example image" class="img-fluid rounded z-depth-1" %}
-  </div>
-  <div class="col-sm-4 mt-3 mt-md-0">
-    {% include figure.liquid path="assets/img/11.jpg" title="example image" class="img-fluid rounded z-depth-1" %}
-  </div>
-</div>
-```
-
-{% endraw %}
