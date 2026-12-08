@@ -510,6 +510,17 @@ ninja.data = [{
             window.location.href = "/blog/2025/my-3d-printer/";
           
         },
+      },{id: "post-20-years-in-education",
+        
+          title: "20 years in Education",
+        
+        description: "1970s Technology, does it hold up?",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2025/teaching/";
+          
+        },
       },{id: "post-becoming-a-genealogist-getting-started-with-ancestry",
         
           title: "Becoming a Genealogist - Getting Started with Ancestry",
