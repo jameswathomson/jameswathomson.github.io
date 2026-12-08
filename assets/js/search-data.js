@@ -37,7 +37,18 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/about-me/";
           },
-        },{id: "post-t-shirt-printing",
+        },{id: "post-life-is-political",
+        
+          title: "Life is Political",
+        
+        description: "Love it or hate it our lives are shaped by politics",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/life-is-political/";
+          
+        },
+      },{id: "post-t-shirt-printing",
         
           title: "T-Shirt Printing",
         
@@ -48,15 +59,15 @@ ninja.data = [{
             window.location.href = "/blog/2026/tshirt-printing/";
           
         },
-      },{id: "post-my-3d-printer",
+      },{id: "post-helmet-hooks",
         
-          title: "My 3D Printer",
+          title: "Helmet Hooks",
         
-        description: "The evolving story of my 3d printing from my first experience of it to my home lab",
+        description: "Solving a space problem",
         section: "Posts",
         handler: () => {
           
-            window.location.href = "/blog/2026/my-3d-printer/";
+            window.location.href = "/blog/2026/Helmet-hooks/";
           
         },
       },{id: "post-01-12-26-oxford-united-2-1-swfc-dirty-wednesday-better-but-still-lost",
@@ -477,6 +488,28 @@ ninja.data = [{
             window.location.href = "/blog/2026/28-02-26-swfc-1-3-southampton-same-struggle-same-result/";
           
         },
+      },{id: "post-car-seat-shelves",
+        
+          title: "Car Seat Shelves",
+        
+        description: "The problem with cars and kids",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2025/Car-seat-shelves/";
+          
+        },
+      },{id: "post-my-3d-printer",
+        
+          title: "My 3D Printer",
+        
+        description: "The evolving story of my 3d printing from my first experience of it to my home lab",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2025/my-3d-printer/";
+          
+        },
       },{id: "post-becoming-a-genealogist-getting-started-with-ancestry",
         
           title: "Becoming a Genealogist - Getting Started with Ancestry",
@@ -596,29 +629,34 @@ ninja.data = [{
           description: "",
           section: "News",handler: () => {
               window.location.href = "/news/announcement_3/";
-            },},{id: "projects-project-2",
-          title: 'project 2',
-          description: "a project with a background image and giscus comments",
+            },},{id: "projects-3d-printing",
+          title: '3D Printing',
+          description: "My journey into 3D printing, from the Flashforge AD5X to designing and creating my own models.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/1_project/";
+            },},{id: "projects-t-shirt-printing",
+          title: 'T-Shirt Printing',
+          description: "How I got into making my own shirts on the cheap",
           section: "Projects",handler: () => {
               window.location.href = "/projects/2_project/";
-            },},{id: "projects-project-3-with-very-long-name",
-          title: 'project 3 with very long name',
-          description: "a project that redirects to another website",
+            },},{id: "projects-diy-amp-home",
+          title: 'DIY &amp;amp; Home',
+          description: "My exploits building stuff with tools other than a keyboard",
           section: "Projects",handler: () => {
               window.location.href = "/projects/3_project/";
-            },},{id: "projects-project-4",
-          title: 'project 4',
-          description: "another without an image",
+            },},{id: "projects-vlogging-amp-media",
+          title: 'Vlogging &amp;amp; Media',
+          description: "My Podcast and Vlogs",
           section: "Projects",handler: () => {
               window.location.href = "/projects/4_project/";
-            },},{id: "projects-project-5",
-          title: 'project 5',
-          description: "a project with a background image",
+            },},{id: "projects-electronics",
+          title: 'Electronics',
+          description: "Keeping my hand in with electronics",
           section: "Projects",handler: () => {
               window.location.href = "/projects/5_project/";
-            },},{id: "projects-project-6",
-          title: 'project 6',
-          description: "a project with no image",
+            },},{id: "projects-server-amp-technology",
+          title: 'Server &amp;amp; Technology',
+          description: "Embracing technology at home",
           section: "Projects",handler: () => {
               window.location.href = "/projects/6_project/";
             },},{id: "projects-project-7",
