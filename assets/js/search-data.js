@@ -37,18 +37,7 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/about-me/";
           },
-        },{id: "post-10-12-26-leicester-2-0-swfc-deja-vu-as-owls-giving-off-last-season-vibes",
-        
-          title: "10/12/26 Leicester 2-0 SWFC: Deja vu as owls giving off last season vibes...",
-        
-        description: "A fighting display first half but the legs and the luck aren&#39;t with us as we went down 2-0 to the Foxes",
-        section: "Posts",
-        handler: () => {
-          
-            window.location.href = "/blog/2026/10-12-26-leicester-2-0-swfc-deja-vu-as-owls-giving-off-last-season-vibes/";
-          
-        },
-      },{id: "post-life-is-political",
+        },{id: "post-life-is-political",
         
           title: "Life is Political",
         
