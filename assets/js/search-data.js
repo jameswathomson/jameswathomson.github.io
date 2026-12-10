@@ -642,6 +642,17 @@ ninja.data = [{
             window.open("https://www.linkedin.com/pulse/nurturing-nurturers-health-well-being-further-james-thomson-lbcle/?trackingId=4AjdKcZqq3kgf076Om0EzQ%3D%3D", "_blank");
           
         },
+      },{id: "post-my-leanto-roof",
+        
+          title: "My Leanto Roof",
+        
+        description: "Covering up the decking in the back garden",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2016/leanto-roof/";
+          
+        },
       },{id: "books-the-godfather",
           title: 'The Godfather',
           description: "",

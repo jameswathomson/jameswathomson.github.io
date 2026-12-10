@@ -184,7 +184,7 @@ if (goalItems.length && !goalItems.every(t => t.toLowerCase().includes('no goals
       sourceTarget.appendChild(a);
     });
   });
-['Match Facts', 'Goalscorers', 'Match Statistics', 'Sources'].forEach(name => {
+['Match Facts', 'Goalscorers', 'Match Statistics'].forEach(name => {
   const heading = headings.find(h => h.textContent.trim().toLowerCase() === name.toLowerCase());
 
   if (!heading) return;
