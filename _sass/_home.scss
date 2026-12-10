@@ -197,44 +197,107 @@
     }
   }
 
+  
   /* LATEST WRITING */
 
   .thinking-latest {
     .thinking-section-heading {
-      margin-bottom: 1.2rem;
+      margin-bottom: 1.5rem;
     }
   }
 
-  .thinking-post {
+  .thinking-post-grid {
     display: grid;
-    grid-template-columns: 120px 1fr 24px;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.25rem;
+  }
+
+  .thinking-post-card {
+    display: flex;
     align-items: center;
+    justify-content: space-between;
     gap: 1rem;
-    padding: 1.1rem 0;
-    border-bottom: 1px solid var(--workshop-line);
+    min-width: 0;
+    min-height: 155px;
+    padding: 1.25rem;
+    background: #fff;
+    border: 1px solid var(--workshop-line);
+    border-radius: 10px;
     color: var(--workshop-ink);
     text-decoration: none;
+    transition: transform 0.2s ease, box-shadow 0.2s ease,
+                border-color 0.2s ease;
 
     &:hover {
-      color: var(--workshop-blue);
+      transform: translateY(-3px);
+      box-shadow: 0 6px 20px rgba(23, 43, 69, 0.09);
+      border-color: #c5d3e4;
+      color: var(--workshop-ink);
       text-decoration: none;
+    }
+
+    .thinking-post-content {
+      flex: 1;
+      min-width: 0;
+    }
+
+    .thinking-post-category {
+      display: block;
+      margin-bottom: 0.5rem;
+      color: var(--workshop-blue);
+      font-size: 0.68rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+    }
+
+    h3 {
+      margin: 0 0 0.5rem;
+      color: var(--workshop-ink);
+      font-size: 1.1rem;
+      font-weight: 700;
+      line-height: 1.25;
+    }
+
+    .thinking-post-description {
+      margin: 0 0 0.8rem;
+      color: var(--workshop-muted);
+      font-size: 0.82rem;
+      line-height: 1.45;
+    }
+
+    .thinking-post-date {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.5rem;
+      color: var(--workshop-muted);
+      font-size: 0.72rem;
+    }
+
+    .thinking-post-arrow {
+      color: var(--workshop-blue);
+      font-size: 1rem;
+      font-weight: 700;
+    }
+
+    .thinking-post-image {
+      flex: 0 0 112px;
+      width: 112px;
+      height: 112px;
+      overflow: hidden;
+      border-radius: 8px;
+      background: #f4f6f9;
+
+      img {
+        display: block;
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
+      }
     }
   }
 
-  .thinking-post-date {
-    color: var(--workshop-muted);
-    font-size: 0.78rem;
-  }
-
-  .thinking-post-title {
-    font-size: 1rem;
-    font-weight: 600;
-  }
-
-  .thinking-post-arrow {
-    color: var(--workshop-blue);
-    text-align: right;
-  }
 
   /* CLOSING */
 
@@ -294,14 +357,27 @@
       flex-direction: column;
     }
 
-    .thinking-post {
-      grid-template-columns: 82px 1fr 18px;
-      gap: 0.5rem;
+    
+    .thinking-post-grid {
+      grid-template-columns: 1fr;
+      gap: 0.85rem;
     }
 
-    .thinking-post-title {
-      font-size: 0.9rem;
+    .thinking-post-card {
+      min-height: 130px;
+      padding: 1rem;
+
+      .thinking-post-image {
+        flex-basis: 90px;
+        width: 90px;
+        height: 90px;
+      }
+
+      h3 {
+        font-size: 1rem;
+      }
     }
+
   }
 }
 

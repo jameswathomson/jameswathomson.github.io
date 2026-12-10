@@ -74,6 +74,7 @@
     </div>
   </section>
 
+  
   <!-- Latest writing -->
   <section class="thinking-section thinking-latest">
     <div class="thinking-section-heading">
@@ -85,16 +86,46 @@
     </div>
 
     {% assign recent_posts = site.posts | slice: 0, 4 %}
-    <div class="thinking-post-list">
+
+    <div class="thinking-post-grid">
       {% for post in recent_posts %}
-        <a class="thinking-post" href="{{ post.url | relative_url }}">
-          <span class="thinking-post-date">{{ post.date | date: "%d %b %Y" }}</span>
-          <span class="thinking-post-title">{{ post.title }}</span>
-          <span class="thinking-post-arrow">↗</span>
+        <a class="thinking-post-card" href="{{ post.url | relative_url }}">
+
+          <div class="thinking-post-content">
+            {% assign post_category = post.categories | first %}
+
+            <span class="thinking-post-category">
+              {{ post_category }}
+            </span>
+
+            <h3>{{ post.title }}</h3>
+
+            {% if post.description %}
+              <p class="thinking-post-description">
+                {{ post.description }}
+              </p>
+            {% endif %}
+
+            <span class="thinking-post-date">
+              {{ post.date | date: "%d %b %Y" }}
+              <span class="thinking-post-arrow">↗</span>
+            </span>
+          </div>
+
+          {% if post.thumbnail %}
+            <div class="thinking-post-image">
+              <img
+                src="{{ post.thumbnail | relative_url }}"
+                alt="{{ post.title }} thumbnail"
+                loading="lazy">
+            </div>
+          {% endif %}
+
         </a>
       {% endfor %}
     </div>
   </section>
+
 
   <!-- Closing thought -->
   <section class="thinking-closing">

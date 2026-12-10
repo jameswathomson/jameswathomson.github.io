@@ -3,8 +3,8 @@ layout: post
 title: "Education is Broken"
 date: 2026-12-08 00:23:42
 description: "My thoughts on what's going right and wrong, and suggestions to fix it"
-categories: [Education]
-tags: [Further Education]
+categories: [Personal]
+tags: [further education]
 thumbnail: /assets/img/education.png
 giscus_comments: true
 ---
