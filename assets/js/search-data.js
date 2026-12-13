@@ -37,7 +37,18 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/about-me/";
           },
-        },{id: "post-10-12-26-leicester-2-0-swfc-deja-vu-as-owls-giving-off-last-season-vibes",
+        },{id: "post-test",
+        
+          title: "Test",
+        
+        description: "Test",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/Test/";
+          
+        },
+      },{id: "post-10-12-26-leicester-2-0-swfc-deja-vu-as-owls-giving-off-last-season-vibes",
         
           title: "10/12/26 Leicester 2-0 SWFC: Deja vu as owls giving off last season vibes...",
         
