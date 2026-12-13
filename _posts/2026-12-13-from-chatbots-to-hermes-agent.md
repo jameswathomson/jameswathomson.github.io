@@ -11,15 +11,15 @@ thumbnail: /assets/img/technology.png
 
 ## Introduction
 
-I started experimenting with AI as soon as it became available to the public. I tried ChatGPT, Google’s Bard—now called Gemini—Perplexity, and custom agents built with Poe. Later, while teaching an HND in Computing, I brought AI into the classroom too.
+I started experimenting with AI as soon as it became available to the public. I tried ChatGPT, Google’s Bard, now called Gemini, Perplexity, and custom agents built with Poe. Later, while teaching an HND in Computing, I brought AI into the classroom too.
 
-I could see how tempting it would be for learners to use AI as a shortcut, so I gave sessions on using it well: as a study buddy, a way to explore ideas, and a tool for structuring an essay—not as a machine to write an assignment for them. Some learners were pasting an assignment into ChatGPT and handing in the answer it produced. That gave me a chance to show them the mistakes AI could make, explain why they mattered, and walk through better ways to use it.
+I could see how tempting it would be for learners to use AI as a shortcut, so I gave sessions on using it well: as a study buddy, a way to explore ideas, and a tool for structuring an essay, rather than a machine to write an assignment for them. Some learners were pasting an assignment into ChatGPT and handing in the answer it produced. That gave me a chance to show them the mistakes AI could make, explain why they mattered, and walk through better ways to use it.
 
 I often began lessons with an AI task. My aim wasn’t to pretend the technology was perfect, or to tell learners not to use it. It was to help them understand what it could do, where it could let them down, and how to work with it thoughtfully.
 
 ## Generative AI: useful, but not quite what I wanted
 
-For a while, I used the free versions of the various AI tools. I could see their benefits, but also their limitations. As a science-fiction fan, I had a fairly clear idea of the kind of AI I wanted—and what was available still felt some way off.
+For a while, I used the free versions of the various AI tools. I could see their benefits, but also their limitations. As a science-fiction fan, I had a fairly clear idea of the kind of AI I wanted. What was available still felt some way off.
 
 There were plenty of useful moments. I could generate an image for fun or for work, and image generation had moved beyond the strange, Picasso-like results of its early days. I could keep several conversations going, search through them later and pick up an old thread. But the whole experience still felt a bit messy.
 
@@ -41,7 +41,7 @@ I’ve always been a fan of the _Iron Man_ films, and before that, _Star Trek_. 
 
 When Google’s home devices came out, I put a Mini in every room. I preferred Google’s voice to Alexa’s, although Alexa seemed a little ahead when it came to home automation.
 
-At college, I’d taught the Internet of Things and supervised electronics projects. I could see how voice assistants, connected devices and coding tools such as Node-RED and IFTTT fitted together. The pieces of a more capable assistant were beginning to appear. I could see the direction we were heading in: a real-life Jarvis, perhaps—but we were getting there slowly.
+At college, I’d taught the Internet of Things and supervised electronics projects. I could see how voice assistants, connected devices and coding tools such as Node-RED and IFTTT fitted together. The pieces of a more capable assistant were beginning to appear. I could see the direction we were heading in: a real-life Jarvis, perhaps, but we were getting there slowly.
 
 ## Finding Hermes-Agent
 
@@ -59,16 +59,16 @@ A particularly useful example is my job search. I keep my CV, references, job de
 
 I’ve also been doing a lot with Docker, and I now have quite a few containers running on my server. Keeping an eye on all of that takes work. I have automatic updates and some recovery options, but in my science-fiction ideal, I wanted an assistant that could help look after the system too.
 
-Hermes can run commands on my PC. I can ask it to investigate an issue, explain what it thinks needs doing and—where appropriate—ask before it makes changes. That makes the experience feel very different from simply asking a chatbot for advice.
+Hermes can run commands on my PC. I can ask it to investigate an issue, explain what it thinks needs doing and, where appropriate, ask before it makes changes. That makes the experience feel very different from simply asking a chatbot for advice.
 
-One example was clearing out several redundant Docker services. The job involved more than stopping containers: it also meant removing related files and dependencies, and tidying the corresponding tiles on my monitoring website, Homepage. I asked Hermes to handle the work and investigate any further problems Homepage flagged. It identified what needed attention, checked with me before proceeding, and then carried out the agreed changes. That saved me a lot of effort—and, as we worked through it, Hermes also built up a better understanding of how my Docker setup was organised.
+One example was clearing out several redundant Docker services. The job involved more than stopping containers: it also meant removing related files and dependencies, and tidying the corresponding tiles on my monitoring website, Homepage. I asked Hermes to handle the work and investigate any further problems Homepage flagged. It identified what needed attention, checked with me before proceeding, and then carried out the agreed changes. That saved me a lot of effort. As we worked through it, Hermes also built up a better understanding of how my Docker setup was organised.
 
-## An assistant that remembers—and shows up
+## An assistant that remembers and shows up
 
 Hermes can also run regular routines. Some are simple reminders; others are research tasks. For example, I have a Friday preview for my podcast, with specific instructions on what to research and how to present the findings. It arrives at about 3:05 pm on Fridays, ready for me to use in preparing the podcast.
 
 I also have a daily routine that looks for jobs matching my CV and reports back at 9 am. Those are two examples of how I use scheduled tasks: to keep useful work moving without having to remember to start each search or research session myself.
 
-This is getting closer to the assistant I’d imagined—not because it can do absolutely everything, but because it can remember context, help with practical tasks and run routines I’ve asked it to handle. It can also connect with systems such as Home Assistant and n8n, which opens up plenty of possibilities.
+This is getting closer to the assistant I’d imagined. It can’t do absolutely everything, but it can remember context, help with practical tasks and run routines I’ve asked it to handle. It can also connect with systems such as Home Assistant and n8n, which opens up plenty of possibilities.
 
 The future of AI and these newer agents is exciting. I’m glad I embraced the technology early, kept exploring what it could and couldn’t do, and learned how to use it thoughtfully. What began as experimenting with chatbots has become something much closer to the capable, connected assistant I’d pictured in science fiction.
