@@ -37,7 +37,18 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/about-me/";
           },
-        },{id: "post-10-12-26-leicester-2-0-swfc-deja-vu-as-owls-giving-off-last-season-vibes",
+        },{id: "post-from-chatgpt-to-hermes-agent-the-assistant-i-was-looking-for",
+        
+          title: "From ChatGPT to Hermes-Agent: The Assistant I Was Looking For",
+        
+        description: "From teaching learners to use AI well to building a more capable assistant, this is my journey from chatbots to Hermes-Agent.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/from-chatbots-to-hermes-agent/";
+          
+        },
+      },{id: "post-10-12-26-leicester-2-0-swfc-deja-vu-as-owls-giving-off-last-season-vibes",
         
           title: "10/12/26 Leicester 2-0 SWFC: Deja vu as owls giving off last season vibes...",
         
