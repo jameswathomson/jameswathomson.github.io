@@ -37,18 +37,7 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/about-me/";
           },
-        },{id: "post-19-12-26-swfc-1-1-luton-town-well-deserved-for-the-owls-as-they-show-some-fight",
-        
-          title: "19/12/26 SWFC 1-1 Luton Town: Well deserved for the Owls as they show...",
-        
-        description: "Most Wednesday fans would have taken a point before the match and that&#39;s exactly what we got. a battling performance against a classy Luton team. very dangerous on the break but we got what we deserved",
-        section: "Posts",
-        handler: () => {
-          
-            window.location.href = "/blog/2026/19-12-26-swfc-1-1-luton-town-well-deserved-for-the-owls-as-they-show-some-fight/";
-          
-        },
-      },{id: "post-from-chatgpt-to-hermes-agent-the-assistant-i-was-looking-for",
+        },{id: "post-from-chatgpt-to-hermes-agent-the-assistant-i-was-looking-for",
         
           title: "From ChatGPT to Hermes-Agent: The Assistant I Was Looking For",
         
