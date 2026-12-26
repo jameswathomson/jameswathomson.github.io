@@ -37,7 +37,18 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/about-me/";
           },
-        },{id: "post-19-12-26-swfc-1-1-luton-town-well-deserved-for-the-owls-as-they-show-some-fight",
+        },{id: "post-26-12-26-burton-albion-1-1-swfc-too-title-too-late",
+        
+          title: "26/12/26 Burton Albion 1-1 SWFC: Too title too late",
+        
+        description: "A dominant Sheffield Wednesday team team out of gas against a game Burton and fetched on the reinforcements but far too late",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/26-12-26-burton-albion-1-1-swfc-too-title-too-late/";
+          
+        },
+      },{id: "post-19-12-26-swfc-1-1-luton-town-well-deserved-for-the-owls-as-they-show-some-fight",
         
           title: "19/12/26 SWFC 1-1 Luton Town: Well deserved for the Owls as they show...",
         
