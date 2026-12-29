@@ -37,18 +37,7 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/about-me/";
           },
-        },{id: "post-29-12-25-swfc-5-0-mansfield-town-first-class-wednesday-give-the-stags-a-spanking",
-        
-          title: "29/12/25 SWFC 5-0 Mansfield Town: First class Wednesday give the stags a spanking...",
-        
-        description: "Five nil to the Owls as Christmas came slightly late at Hillsborough.",
-        section: "Posts",
-        handler: () => {
-          
-            window.location.href = "/blog/2026/29-12-25-swfc-5-0-mansfield-town-first-class-wednesday-give-the-stags-a-spanking/";
-          
-        },
-      },{id: "post-26-12-26-burton-albion-1-1-swfc-too-title-too-late",
+        },{id: "post-26-12-26-burton-albion-1-1-swfc-too-title-too-late",
         
           title: "26/12/26 Burton Albion 1-1 SWFC: Too title too late",
         
