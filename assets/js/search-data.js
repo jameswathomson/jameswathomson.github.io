@@ -37,7 +37,18 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/about-me/";
           },
-        },{id: "post-29-12-26-swfc-5-0-mansfield-town-first-class-wednesday-give-the-stags-a-spanking",
+        },{id: "post-01-01-27-swfc-1-1-huddersfield-town-good-point-but-it-could-have-been-better",
+        
+          title: "01/01/27 SWFC 1-1 Huddersfield Town: Good point but it could have been better...",
+        
+        description: "An unchanged Wednesday for the new year and another solid performance",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2027/01-01-27-swfc-1-1-huddersfield-town-good-point-but-it-could-have-been-better/";
+          
+        },
+      },{id: "post-29-12-26-swfc-5-0-mansfield-town-first-class-wednesday-give-the-stags-a-spanking",
         
           title: "29/12/26 SWFC 5-0 Mansfield Town: First class Wednesday give the stags a spanking...",
         
